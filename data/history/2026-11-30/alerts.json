@@ -1,0 +1,86 @@
+[
+ {
+  "symbol": "VRTX",
+  "name": "Vertex Pharmaceuticals",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 534.57,
+  "rail": 507.5865,
+  "m23": 541.0617,
+  "dist_pct": 5.32,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "3491.TWO",
+  "name": "昇達科",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 1625.0,
+  "rail": 1601.7391,
+  "m23": 1336.5217,
+  "dist_pct": 1.45,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "3715.TW",
+  "name": "定穎投控",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 153.0,
+  "rail": 150.9565,
+  "m23": 127.0087,
+  "dist_pct": 1.35,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "SCHW",
+  "name": "Charles Schwab Corporation",
+  "group": "美股",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 94.06,
+  "rail": 94.753,
+  "m23": 91.6374,
+  "dist_pct": -0.73,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
+ },
+ {
+  "symbol": "NG=F",
+  "name": "天然氣期貨",
+  "group": "期貨商品",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 3.491,
+  "rail": 3.575,
+  "m23": 3.129,
+  "dist_pct": -2.35,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "7765.TW",
+  "name": "中華資安",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 308.0,
+  "rail": 318.8478,
+  "m23": 263.9783,
+  "dist_pct": -3.4,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "2345.TW",
+  "name": "智邦",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 1620.0,
+  "rail": 1693.0435,
+  "m23": 1478.4783,
+  "dist_pct": -4.31,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
+ }
+]
