@@ -2,9 +2,9 @@
  {
   "symbol": "^TWII",
   "name": "台灣加權指數",
-  "date": "2026-11-30",
-  "close": 41119.5508,
-  "chg_pct": 4.61,
+  "date": "2026-11-27",
+  "close": 39308.0781,
+  "chg_pct": 0.4,
   "partial_latest": null
  },
  {
@@ -13,7 +13,10 @@
   "date": "2026-11-27",
   "close": 7297.4902,
   "chg_pct": 1.6,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-11-30",
+   "price": 7348.27978515625
+  }
  },
  {
   "symbol": "^IXIC",
@@ -21,7 +24,10 @@
   "date": "2026-11-27",
   "close": 24129.5,
   "chg_pct": 2.31,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-11-30",
+   "price": 24437.517578125
+  }
  },
  {
   "symbol": "^SOX",
@@ -29,7 +35,10 @@
   "date": "2026-11-27",
   "close": 9186.71,
   "chg_pct": 4.69,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-11-30",
+   "price": 9494.052734375
+  }
  },
  {
   "symbol": "NQ=F",
@@ -39,7 +48,7 @@
   "chg_pct": 2.55,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 27111.75
+   "price": 27142.5
   }
  },
  {
@@ -50,7 +59,7 @@
   "chg_pct": 2.94,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 3693.89990234375
+   "price": 3658.199951171875
   }
  },
  {
@@ -61,7 +70,7 @@
   "chg_pct": -0.72,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 84.27999877929688
+   "price": 82.41999816894531
   }
  },
  {
@@ -72,7 +81,7 @@
   "chg_pct": 0.88,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 92.05999755859375
+   "price": 87.94000244140625
   }
  },
  {
@@ -83,18 +92,18 @@
   "chg_pct": -0.82,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 32.946998596191406
+   "price": 32.84000015258789
   }
  },
  {
   "symbol": "BTC-USD",
   "name": "比特幣",
-  "date": "2026-11-28",
-  "close": 59321.4219,
-  "chg_pct": -0.91,
+  "date": "2026-11-29",
+  "close": 59959.4844,
+  "chg_pct": 1.08,
   "partial_latest": {
    "date": "2026-11-30",
-   "price": 60063.98828125
+   "price": 57990.98828125
   }
  }
 ]
