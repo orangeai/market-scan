@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import io
 import logging
+import time
 
 import pandas as pd
 import requests
@@ -100,10 +101,21 @@ US_FALLBACK = [
 ]
 
 
-def _get_json(url: str):
-    r = requests.get(url, headers=HEADERS, timeout=30)
-    r.raise_for_status()
-    return r.json()
+def _get_json(url: str, timeout: int = 60, retries: int = 3, backoff: float = 2.0):
+    """GET JSON。逾時或 HTTP 錯誤時指數退避重試（GitHub runner 連 TWSE/TPEx 偶發 Read timed out）。"""
+    last: Exception | None = None
+    for i in range(retries):
+        try:
+            r = requests.get(url, headers=HEADERS, timeout=timeout)
+            r.raise_for_status()
+            return r.json()
+        except Exception as e:  # noqa: BLE001
+            last = e
+            log.warning("GET %s failed (%d/%d): %s", url, i + 1, retries, e)
+            if i < retries - 1:
+                time.sleep(backoff * (2 ** i))
+    assert last is not None
+    raise last
 
 
 def _num(x) -> float:
@@ -135,6 +147,8 @@ def tw_listed(top_n: int = 200) -> tuple[dict[str, str], str]:
 def tw_otc(top_n: int = 60) -> tuple[dict[str, str], str]:
     """上櫃(TPEx)依當日成交金額排序。"""
     try:
+        # 與 twse.latest_official_bars 同一支 OpenAPI。2026-12-01 14:30 這支逾時被略過，
+        # 約一分鐘後同一輪的官方行情卻成功（TPEx 995 檔）；先重試，仍失敗再由 scan.run 回補。
         rows = _get_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes")
         out = []
         for r in rows:

@@ -5,7 +5,7 @@ import argparse
 import json
 import logging
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -49,6 +49,90 @@ def write_csv(df: pd.DataFrame, path: Path, tail: int):
     df.tail(tail).round(4).to_csv(path)
 
 
+OTC_RECOVER_N = 60
+
+
+def expected_session_date(now_local: datetime, close_hm: tuple[int, int]) -> str:
+    """收盤（或資料公布）時間過了才算當天，否則退回上一個平日。"""
+    d = now_local.date()
+    if now_local.weekday() >= 5 or (now_local.hour, now_local.minute) < close_hm:
+        d -= timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= timedelta(days=1)
+    return d.isoformat()
+
+
+def _as_day(v) -> str:
+    if v is None:
+        return ""
+    try:
+        if pd.isna(v):
+            return ""
+    except (TypeError, ValueError):
+        pass
+    text = str(v).strip()
+    return "" if not text or text == "None" or text == "nan" else text[:10]
+
+
+def build_stale_warning(sources: dict, last_dates: dict, exp: dict, chip_date, exp_chips: str) -> dict:
+    """日K 過期、觀察池略過或改走備用清單、籌碼早於應公布日。"""
+    stale = {
+        g: f"最後日期 {last_dates.get(g)} 早於預期 {e}(可能是假日，或資料源尚未更新)"
+        for g, e in exp.items() if last_dates.get(g) and last_dates[g] < e
+    }
+    for key, label in (("tw_otc", "上櫃觀察池"), ("tw_listed", "上市觀察池"), ("us", "美股觀察池")):
+        src = str(sources.get(key) or "")
+        if src.startswith(("略過", "備用清單", "沿用")):
+            stale[key] = f"{label}未成功更新：{src}"
+    got = _as_day(chip_date)
+    if not got:
+        stale["chips"] = "無籌碼資料"
+    elif got < exp_chips:
+        stale["chips"] = f"籌碼最後日期 {got} 早於預期 {exp_chips}（已落後應公布資料）"
+    return stale
+
+
+def recover_skipped_otc(sources: dict, daily: dict, failed: list, uni: pd.DataFrame, meta_of: dict,
+                        official: dict, names: dict | None = None, values: dict | None = None) -> pd.DataFrame:
+    """上櫃觀察池若被略過，用同場次已成功的官方行情補成交值前 60 檔並抓歷史。"""
+    if not str(sources.get("tw_otc") or "").startswith("略過"):
+        return uni
+    names = names or {}
+    values = values or {}
+    scored = []
+    for sym, (_d, bar) in official.items():
+        sym = str(sym)
+        code = sym[:-4] if sym.endswith(".TWO") else ""
+        if not (len(code) == 4 and code.isdigit() and not code.startswith("0")):
+            continue
+        value = values.get(sym)
+        if not value:
+            value = (bar.get("Close") or 0) * (bar.get("Volume") or 0)
+        scored.append((value, sym))
+    scored.sort(key=lambda t: t[0], reverse=True)
+    missing = [sym for _v, sym in scored[:OTC_RECOVER_N] if sym not in daily]
+    if not missing:
+        return uni
+    more, fail_otc = fetch.download(missing, period="2y", interval="1d")
+    daily.update(more)
+    failed.extend(fail_otc)
+    new_rows = []
+    for sym in more:
+        if sym in meta_of:
+            continue
+        name = names.get(sym, "")
+        meta_of[sym] = {"name": name, "group": "台股"}
+        new_rows.append({"symbol": sym, "name": name, "group": "台股"})
+    if new_rows:
+        uni = pd.concat([uni, pd.DataFrame(new_rows)], ignore_index=True)
+    if more:
+        sources["tw_otc"] += f"；同場次已用官方行情補 {len(more)} 檔"
+    if fail_otc:
+        sources["tw_otc"] += f"；歷史下載失敗 {len(fail_otc)} 檔"
+    log.info("recovered %d OTC symbols from official bars (%d history failed)", len(more), len(fail_otc))
+    return uni
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data")
@@ -69,8 +153,10 @@ def main():
     log.info("daily ok=%d failed=%d", len(daily), len(failed))
 
     # ---- 台股：用證交所/櫃買官方資料補上 Yahoo 尚未更新的最新一日 ------------------
+    official, official_note, official_names, official_values = twse.latest_official_bars()
+    # 觀察池若上櫃逾時被略過，同場次官方行情往往已經成功（2026-12-01：略過後仍印出 TPEx 995 檔）。
+    uni = recover_skipped_otc(sources, daily, failed, uni, meta_of, official, official_names, official_values)
     tw_daily = {s: d for s, d in daily.items() if s.endswith((".TW", ".TWO"))}
-    official, official_note = twse.latest_official_bars()
     patched = twse.patch(tw_daily, official)
     daily.update(tw_daily)
     log.info("official TW patch: %s; patched %d", official_note, len(patched))
@@ -270,17 +356,11 @@ def main():
         ds = [daily[s].index[-1].date() for s in daily if meta_of[s]["group"] == g and len(daily[s])]
         if ds:
             last_dates[g] = str(pd.Series(ds).mode().iloc[0])
-    def expected(now_local, close_hm):
-        d = now_local.date()
-        if now_local.weekday() >= 5 or (now_local.hour, now_local.minute) < close_hm:
-            d = d - pd.Timedelta(days=1)
-        while d.weekday() >= 5:
-            d = d - pd.Timedelta(days=1)
-        return str(d)
 
-    exp = {"台股": expected(now_tpe, (13, 45)), "美股": expected(now_ny, (16, 15))}
-    stale = {g: f"最後日期 {last_dates.get(g)} 早於預期 {e}(可能是假日，或資料源尚未更新)"
-             for g, e in exp.items() if last_dates.get(g) and last_dates[g] < e}
+    exp = {"台股": expected_session_date(now_tpe, (13, 45)), "美股": expected_session_date(now_ny, (16, 15))}
+    # 14:30 掃描只用到前一交易日籌碼；約 21:00 融資融券公布後才預期當天。
+    exp_chips = expected_session_date(now_tpe, (21, 0))
+    stale = build_stale_warning(sources, last_dates, exp, chip_date, exp_chips)
     meta = {
         "generated_at_taipei": now_tpe.strftime("%Y-%m-%d %H:%M"),
         "generated_at_utc": now_utc.strftime("%Y-%m-%d %H:%M"),
@@ -293,6 +373,7 @@ def main():
         "failed_60m": failed_60m,
         "last_bar_date_by_group": last_dates,
         "chips_last_date": chip_date,
+        "expected_chips_date": exp_chips,
         "expected_last_date": exp,
         "stale_warning": stale,
         "tw_official_patch": {"note": official_note, "patched_count": len(patched)},
@@ -303,7 +384,8 @@ def main():
             "週K 由日K 合併(週五為一週結束);週一至週四執行時，最後一根週K 為本週未完成的週K。",
             "外匯無真實成交量，量能相關訊號一律不適用;期貨成交量受換月影響，僅供參考。",
             "60分K 時間為台北時間。",
-            "chips:台股三大法人(股)與融資融券(張),由 scan.chips 每晚 21:40 更新，掃描時使用前一交易日為止的資料;目前僅顯示、未計分。",
+            "chips:台股三大法人(股)與融資融券(張),由 scan.chips 每晚 21:40 更新（23:20 補跑），掃描時使用前一交易日為止的資料;目前僅顯示、未計分。",
+            "stale_warning 會標示：日K 早於預期、觀察池被略過或改用備用清單、籌碼早於應公布日（14:30 的掃描只預期前一交易日；約 21:00 後才預期當天）。",
             "extreme_rails:23 日線 ± 過去 60 日最大偏離(S06 極端軌道),可作延伸目標/超跌參考;觸及下軌的空方候選扣 2 分;全部觸及上下軌的標的另列於 alerts.json 與 candidates.md 的「極端軌道提醒」。",
             "rs_lead_recent:近 5 根內出現 RS 領先(S02);突破前 10 根內出現者加 1 分。breakout_failed:突破後收盤曾跌回突破點或 EMA20(S03),僅標記不計分(回測差異不顯著)。",
         ],

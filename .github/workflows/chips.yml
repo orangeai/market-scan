@@ -3,6 +3,7 @@ name: tw-chips
 on:
   schedule:
     - cron: "40 13 * * 1-5"  # 台北時間 週一至週五 21:40(融資融券約 21:00 後公布)
+    - cron: "20 15 * * 1-5"  # 台北 23:20 補跑（主班若因證交所逾時沒寫入，隔場再補）
   workflow_dispatch:
     inputs:
       backfill_days:
@@ -29,6 +30,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Fetch chips
+        id: fetch
+        # 部分日期已寫入時仍要 commit；最後一步再依抓取結果把這次執行標成失敗。
+        continue-on-error: true
         run: |
           if [ "${{ github.event.inputs.backfill_days || '0' }}" != "0" ]; then
             python -m scan.chips --backfill-days "${{ github.event.inputs.backfill_days }}" --max-minutes 320
@@ -36,6 +40,7 @@ jobs:
             python -m scan.chips --update
           fi
       - name: Commit results
+        if: steps.fetch.outcome == 'success' || steps.fetch.outcome == 'failure'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -43,3 +48,6 @@ jobs:
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "chips: $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 10; done
+      - name: Fail if chips fetch failed
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1

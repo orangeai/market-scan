@@ -6,9 +6,8 @@ import re
 from datetime import date
 
 import pandas as pd
-import requests
 
-from .universe import HEADERS
+from .universe import _get_json
 
 log = logging.getLogger(__name__)
 
@@ -53,8 +52,7 @@ def _key(row: dict, *cands: str):
 def _market_date() -> date | None:
     """證交所每日市場成交資訊的最後一筆日期(STOCK_DAY_ALL 沒附日期時用)。"""
     try:
-        rows = requests.get("https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK", headers=HEADERS,
-                            timeout=30).json()
+        rows = _get_json("https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK")
         k = _key(rows[-1], "Date")
         return parse_date(rows[-1][k]) if k else None
     except Exception as e:  # noqa: BLE001
@@ -62,7 +60,8 @@ def _market_date() -> date | None:
         return None
 
 
-def _rows_to_bars(rows, suffix: str, fallback_date: date | None) -> dict[str, tuple[date, dict]]:
+def _rows_to_bars(rows, suffix: str, fallback_date: date | None,
+                  names: dict | None = None, values: dict | None = None) -> dict[str, tuple[date, dict]]:
     out = {}
     if not rows:
         return out
@@ -72,6 +71,8 @@ def _rows_to_bars(rows, suffix: str, fallback_date: date | None) -> dict[str, tu
     kcl = _key(r0, "ClosingPrice", "Close")
     kv = _key(r0, "TradeVolume", "TradingShares")
     kd = _key(r0, "Date")
+    kn = _key(r0, "Name")
+    ka = _key(r0, "TradeValue", "Amount")
     if not all([kc, ko, kh, kl, kcl, kv]):
         log.warning("unexpected fields: %s", list(r0))
         return out
@@ -82,30 +83,35 @@ def _rows_to_bars(rows, suffix: str, fallback_date: date | None) -> dict[str, tu
         o, h, l, c, v = (_num(r.get(k)) for k in (ko, kh, kl, kcl, kv))
         if None in (o, h, l, c, v) or c <= 0:
             continue  # 當日無成交
-        out[f"{str(r[kc]).strip()}{suffix}"] = (d, {"Open": o, "High": h, "Low": l, "Close": c, "Volume": v})
+        sym = f"{str(r[kc]).strip()}{suffix}"
+        out[sym] = (d, {"Open": o, "High": h, "Low": l, "Close": c, "Volume": v})
+        if names is not None and kn:
+            names[sym] = str(r.get(kn) or "").strip()
+        if values is not None:
+            amt = _num(r.get(ka)) if ka else None
+            values[sym] = amt if amt else (c or 0) * (v or 0)
     return out
 
 
-def latest_official_bars() -> tuple[dict[str, tuple[date, dict]], str]:
-    bars, notes = {}, []
+def latest_official_bars() -> tuple[dict[str, tuple[date, dict]], str, dict[str, str], dict[str, float]]:
+    """回傳 (K 棒, 說明, 名稱, 成交值)。成交值供上櫃觀察池逾時時補排名，不寫進 K 棒。"""
+    bars, notes, names, values = {}, [], {}, {}
     try:
-        rows = requests.get("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL", headers=HEADERS,
-                            timeout=30).json()
+        rows = _get_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
         need_date = rows and not _key(rows[0], "Date")
-        b = _rows_to_bars(rows, ".TW", _market_date() if need_date else None)
+        b = _rows_to_bars(rows, ".TW", _market_date() if need_date else None, names, values)
         bars.update(b)
         notes.append(f"TWSE {len(b)} 檔")
     except Exception as e:  # noqa: BLE001
         notes.append(f"TWSE 失敗: {e}")
     try:
-        rows = requests.get("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes", headers=HEADERS,
-                            timeout=30).json()
-        b = _rows_to_bars(rows, ".TWO", None)
+        rows = _get_json("https://www.tpex.org.tw/openapi/v1/tpex_mainboard_quotes")
+        b = _rows_to_bars(rows, ".TWO", None, names, values)
         bars.update(b)
         notes.append(f"TPEx {len(b)} 檔")
     except Exception as e:  # noqa: BLE001
         notes.append(f"TPEx 失敗: {e}")
-    return bars, ";".join(notes)
+    return bars, ";".join(notes), names, values
 
 
 def patch(daily: dict[str, pd.DataFrame], bars) -> list[str]:
