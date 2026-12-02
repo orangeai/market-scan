@@ -7,7 +7,7 @@
   "chg_pct": 1.02,
   "partial_latest": {
    "date": "2026-12-02",
-   "price": 41376.96875
+   "price": 41244.78125
   }
  },
  {
@@ -38,32 +38,32 @@
   "symbol": "NQ=F",
   "name": "那斯達克100期貨(小那同步)",
   "date": "2026-12-01",
-  "close": 27335.75,
-  "chg_pct": 0.87,
+  "close": 27349.25,
+  "chg_pct": 0.92,
   "partial_latest": null
  },
  {
   "symbol": "GC=F",
   "name": "黃金期貨",
   "date": "2026-12-01",
-  "close": 3598.3,
-  "chg_pct": -1.84,
+  "close": 3611.5,
+  "chg_pct": -1.48,
   "partial_latest": null
  },
  {
   "symbol": "CL=F",
   "name": "WTI原油期貨",
   "date": "2026-12-01",
-  "close": 86.55,
-  "chg_pct": 5.04,
+  "close": 86.73,
+  "chg_pct": 5.25,
   "partial_latest": null
  },
  {
   "symbol": "BZ=F",
   "name": "布蘭特原油期貨",
   "date": "2026-12-01",
-  "close": 92.36,
-  "chg_pct": -3.45,
+  "close": 92.49,
+  "chg_pct": -3.31,
   "partial_latest": null
  },
  {
@@ -74,7 +74,7 @@
   "chg_pct": -0.35,
   "partial_latest": {
    "date": "2026-12-02",
-   "price": 32.95100021362305
+   "price": 32.95000076293945
   }
  },
  {
@@ -85,7 +85,7 @@
   "chg_pct": -0.71,
   "partial_latest": {
    "date": "2026-12-02",
-   "price": 59715.2890625
+   "price": 59867.1796875
   }
  }
 ]
