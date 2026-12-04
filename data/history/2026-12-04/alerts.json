@@ -12,6 +12,18 @@
   "note": "超跌：觀察是否止跌"
  },
  {
+  "symbol": "2618.TW",
+  "name": "長榮航",
+  "group": "台股",
+  "type": "跌過頭",
+  "trend": "長多",
+  "close": 44.85,
+  "rail": 44.7891,
+  "m23": 46.2783,
+  "dist_pct": 0.14,
+  "note": "長多拉回到極端下軌：留意止跌後的買點"
+ },
+ {
   "symbol": "MSFT",
   "name": "Microsoft",
   "group": "美股",

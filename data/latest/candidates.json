@@ -145,23 +145,23 @@
    "趨勢7/7(完整趨勢模板)",
    "Pocket Pivot",
    "均線糾結",
-   "相對強度百分位 85.6"
+   "相對強度百分位 86.0"
   ],
   "chips": {
-   "date": "2026-12-03",
-   "foreign_lots": 9421,
-   "trust_lots": 86,
-   "dealer_lots": 134,
-   "foreign_streak": 10,
-   "trust_streak": 1,
-   "foreign_5d_pct_vol": 75.39,
-   "trust_5d_pct_vol": -69.26,
-   "inst_5d_pct_vol": 7.78,
-   "margin_bal": 6043,
-   "margin_5d_chg_pct": -4.92,
-   "short_margin_ratio_pct": 5.69
+   "date": "2026-12-04",
+   "foreign_lots": 1765,
+   "trust_lots": 211,
+   "dealer_lots": -169,
+   "foreign_streak": 11,
+   "trust_streak": 2,
+   "foreign_5d_pct_vol": 64.02,
+   "trust_5d_pct_vol": -53.23,
+   "inst_5d_pct_vol": 12.1,
+   "margin_bal": 5890,
+   "margin_5d_chg_pct": -10.46,
+   "short_margin_ratio_pct": 5.93
   },
-  "rs_pct_in_group": 85.6,
+  "rs_pct_in_group": 86.0,
   "ret63_pct": 13.65,
   "files": {
    "daily": "bars/2603.TW_D.csv",
@@ -326,7 +326,7 @@
   },
   "partial_latest": {
    "date": "2026-12-04",
-   "price": 0.6584145426750183
+   "price": 0.6587181091308594
   }
  },
  {
@@ -483,6 +483,10 @@
    "daily": "bars/BAC_D.csv",
    "weekly": "bars/BAC_W.csv",
    "h60": "bars/BAC_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 46.90999984741211
   }
  },
  {
@@ -638,6 +642,10 @@
    "daily": "bars/REGN_D.csv",
    "weekly": "bars/REGN_W.csv",
    "h60": "bars/REGN_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 1014.5499877929688
   }
  },
  {
@@ -785,6 +793,10 @@
    "daily": "bars/WELL_D.csv",
    "weekly": "bars/WELL_W.csv",
    "h60": "bars/WELL_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 253.85000610351562
   }
  },
  {
@@ -945,7 +957,7 @@
   },
   "partial_latest": {
    "date": "2026-12-04",
-   "price": 589.0
+   "price": 588.5
   }
  },
  {
@@ -1032,7 +1044,7 @@
    "d": 74.245
   },
   "atr14": 47.2572,
-  "vol_ratio": 1.3148,
+  "vol_ratio": 1.2966,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 482.5435,
@@ -1100,23 +1112,23 @@
    "Pocket Pivot",
    "放量突破",
    "突破後曾跌回突破點/EMA20(未計分)",
-   "相對強度百分位 90.6"
+   "相對強度百分位 91.1"
   ],
   "chips": {
-   "date": "2026-12-03",
-   "foreign_lots": -1409,
-   "trust_lots": 2339,
-   "dealer_lots": 1013,
-   "foreign_streak": -1,
-   "trust_streak": 5,
-   "foreign_5d_pct_vol": 7.8,
-   "trust_5d_pct_vol": 7.37,
-   "inst_5d_pct_vol": 15.94,
-   "margin_bal": 41293,
-   "margin_5d_chg_pct": 4.04,
-   "short_margin_ratio_pct": 3.18
+   "date": "2026-12-04",
+   "foreign_lots": -968,
+   "trust_lots": 3630,
+   "dealer_lots": -269,
+   "foreign_streak": -2,
+   "trust_streak": 6,
+   "foreign_5d_pct_vol": 6.91,
+   "trust_5d_pct_vol": 9.02,
+   "inst_5d_pct_vol": 16.44,
+   "margin_bal": 40390,
+   "margin_5d_chg_pct": -2.34,
+   "short_margin_ratio_pct": 2.85
   },
-  "rs_pct_in_group": 90.6,
+  "rs_pct_in_group": 91.1,
   "ret63_pct": 24.39,
   "files": {
    "daily": "bars/3105.TWO_D.csv",
@@ -1273,6 +1285,10 @@
    "daily": "bars/DIS_D.csv",
    "weekly": "bars/DIS_W.csv",
    "h60": "bars/DIS_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 131.27000427246094
   }
  },
  {
@@ -1349,7 +1365,7 @@
    "d": 89.4897
   },
   "atr14": 2.2131,
-  "vol_ratio": 1.1334,
+  "vol_ratio": 1.1326,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 170.6522,
@@ -1411,23 +1427,23 @@
   "reasons": [
    "趨勢7/7(完整趨勢模板)",
    "均線糾結",
-   "相對強度百分位 97.8"
+   "相對強度百分位 98.3"
   ],
   "chips": {
-   "date": "2026-12-03",
-   "foreign_lots": 475,
+   "date": "2026-12-04",
+   "foreign_lots": 561,
    "trust_lots": 0,
-   "dealer_lots": -6,
-   "foreign_streak": 4,
+   "dealer_lots": 1,
+   "foreign_streak": 5,
    "trust_streak": 0,
-   "foreign_5d_pct_vol": 3.25,
+   "foreign_5d_pct_vol": 4.71,
    "trust_5d_pct_vol": 0.0,
-   "inst_5d_pct_vol": 3.22,
-   "margin_bal": 3085,
-   "margin_5d_chg_pct": -2.77,
-   "short_margin_ratio_pct": 15.59
+   "inst_5d_pct_vol": 4.68,
+   "margin_bal": 2962,
+   "margin_5d_chg_pct": -5.4,
+   "short_margin_ratio_pct": 16.04
   },
-  "rs_pct_in_group": 97.8,
+  "rs_pct_in_group": 98.3,
   "ret63_pct": 84.35,
   "files": {
    "daily": "bars/6199.TWO_D.csv",
@@ -1583,23 +1599,23 @@
    "趨勢7/7(完整趨勢模板)",
    "Pocket Pivot",
    "RS 領先(未計分)",
-   "相對強度百分位 88.3"
+   "相對強度百分位 88.8"
   ],
   "chips": {
-   "date": "2026-12-03",
-   "foreign_lots": 266,
-   "trust_lots": 27,
-   "dealer_lots": 26,
-   "foreign_streak": 4,
-   "trust_streak": 3,
-   "foreign_5d_pct_vol": 9.03,
-   "trust_5d_pct_vol": 3.05,
-   "inst_5d_pct_vol": 12.48,
-   "margin_bal": 970,
-   "margin_5d_chg_pct": -7.71,
-   "short_margin_ratio_pct": 0.21
+   "date": "2026-12-04",
+   "foreign_lots": 254,
+   "trust_lots": -13,
+   "dealer_lots": 70,
+   "foreign_streak": 5,
+   "trust_streak": -1,
+   "foreign_5d_pct_vol": 13.97,
+   "trust_5d_pct_vol": 2.83,
+   "inst_5d_pct_vol": 18.46,
+   "margin_bal": 1344,
+   "margin_5d_chg_pct": 22.52,
+   "short_margin_ratio_pct": 0.6
   },
-  "rs_pct_in_group": 88.3,
+  "rs_pct_in_group": 88.8,
   "ret63_pct": 16.87,
   "files": {
    "daily": "bars/6526.TW_D.csv",
@@ -1751,6 +1767,10 @@
    "daily": "bars/ADP_D.csv",
    "weekly": "bars/ADP_W.csv",
    "h60": "bars/ADP_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 323.54998779296875
   }
  },
  {
@@ -1905,6 +1925,10 @@
    "daily": "bars/LMT_D.csv",
    "weekly": "bars/LMT_W.csv",
    "h60": "bars/LMT_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-04",
+   "price": 627.4550170898438
   }
  },
  {
@@ -2055,7 +2079,7 @@
   },
   "partial_latest": {
    "date": "2026-12-04",
-   "price": 33.01599884033203
+   "price": 33.02399826049805
   }
  },
  {
@@ -2214,7 +2238,7 @@
   },
   "partial_latest": {
    "date": "2026-12-04",
-   "price": 1.294481635093689
+   "price": 1.299291968345642
   }
  },
  {
@@ -2376,7 +2400,7 @@
   },
   "partial_latest": {
    "date": "2026-12-04",
-   "price": 1259.75
+   "price": 1254.5
   }
  }
 ]
