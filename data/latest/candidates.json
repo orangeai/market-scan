@@ -412,7 +412,7 @@
    "d": 48.4707
   },
   "atr14": 7.2973,
-  "vol_ratio": 0.6957,
+  "vol_ratio": 0.7048,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 351.2683,
@@ -642,7 +642,7 @@
   },
   "partial_latest": {
    "date": "2026-12-09",
-   "price": 0.6600224375724792
+   "price": 0.6598482728004456
   }
  },
  {
@@ -721,7 +721,7 @@
    "d": 91.9121
   },
   "atr14": 2.721,
-  "vol_ratio": 1.0762,
+  "vol_ratio": 1.0805,
   "rs_lead_recent": true,
   "extreme_rails": {
    "m23": 124.0809,
@@ -878,7 +878,7 @@
    "d": 87.5306
   },
   "atr14": 28.2391,
-  "vol_ratio": 0.9082,
+  "vol_ratio": 0.9271,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 970.5857,
@@ -1373,7 +1373,7 @@
    "d": 73.9743
   },
   "atr14": 6.3234,
-  "vol_ratio": 0.8724,
+  "vol_ratio": 0.8764,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 311.2378,
@@ -1528,7 +1528,7 @@
    "d": 27.9633
   },
   "atr14": 1.0946,
-  "vol_ratio": 1.4337,
+  "vol_ratio": 1.4384,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 48.7326,
@@ -1681,7 +1681,7 @@
    "d": 80.805
   },
   "atr14": 12.9712,
-  "vol_ratio": 0.7178,
+  "vol_ratio": 0.7212,
   "rs_lead_recent": false,
   "extreme_rails": {
    "m23": 657.1987,
@@ -1903,7 +1903,7 @@
   },
   "partial_latest": {
    "date": "2026-12-09",
-   "price": 32.999000549316406
+   "price": 32.99800109863281
   }
  },
  {
@@ -2392,7 +2392,7 @@
   },
   "partial_latest": {
    "date": "2026-12-09",
-   "price": 1.3050570487976074
+   "price": 1.305091142654419
   }
  }
 ]
