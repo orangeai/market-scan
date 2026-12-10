@@ -1,0 +1,110 @@
+[
+ {
+  "symbol": "2465.TW",
+  "name": "麗臺",
+  "group": "台股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 106.0,
+  "rail": 108.7609,
+  "m23": 127.8913,
+  "dist_pct": -2.54,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "BRK-B",
+  "name": "Berkshire Hathaway",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 563.55,
+  "rail": 567.7456,
+  "m23": 578.4543,
+  "dist_pct": -0.74,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "MDT",
+  "name": "Medtronic",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 89.86,
+  "rail": 90.0522,
+  "m23": 97.5978,
+  "dist_pct": -0.21,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "KDP",
+  "name": "Keurig Dr Pepper",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 33.09,
+  "rail": 32.9843,
+  "m23": 35.3,
+  "dist_pct": 0.32,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "WMT",
+  "name": "Walmart",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 124.62,
+  "rail": 123.9896,
+  "m23": 127.6126,
+  "dist_pct": 0.51,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
+  "symbol": "6919.TW",
+  "name": "康霈*",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 83.9,
+  "rail": 83.087,
+  "m23": 69.087,
+  "dist_pct": 0.98,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "GC=F",
+  "name": "黃金期貨",
+  "group": "期貨商品",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 3801.8,
+  "rail": 3850.8089,
+  "m23": 3780.4913,
+  "dist_pct": -1.27,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "1477.TW",
+  "name": "聚陽",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 272.0,
+  "rail": 279.9348,
+  "m23": 236.5435,
+  "dist_pct": -2.83,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "2049.TW",
+  "name": "上銀",
+  "group": "台股",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 319.0,
+  "rail": 333.5,
+  "m23": 291.5217,
+  "dist_pct": -4.35,
+  "note": "急漲：留意拉回"
+ }
+]
