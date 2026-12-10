@@ -2,9 +2,9 @@
  {
   "symbol": "^TWII",
   "name": "台灣加權指數",
-  "date": "2026-12-08",
-  "close": 38976.8086,
-  "chg_pct": 0.23,
+  "date": "2026-12-10",
+  "close": 38880.1211,
+  "chg_pct": 0.64,
   "partial_latest": null
  },
  {
@@ -19,7 +19,7 @@
   "symbol": "^IXIC",
   "name": "那斯達克指數",
   "date": "2026-12-09",
-  "close": 24063.3828,
+  "close": 24063.3809,
   "chg_pct": 0.16,
   "partial_latest": null
  },
@@ -27,63 +27,63 @@
   "symbol": "^SOX",
   "name": "費城半導體指數",
   "date": "2026-12-09",
-  "close": 9228.1445,
+  "close": 9228.1396,
   "chg_pct": 3.29,
   "partial_latest": null
  },
  {
   "symbol": "NQ=F",
   "name": "那斯達克100期貨(小那同步)",
-  "date": "2026-12-08",
-  "close": 26713.0,
-  "chg_pct": 0.84,
+  "date": "2026-12-09",
+  "close": 26884.25,
+  "chg_pct": 0.64,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 26928.0
+   "date": "2026-12-10",
+   "price": 26587.25
   }
  },
  {
   "symbol": "GC=F",
   "name": "黃金期貨",
-  "date": "2026-12-08",
-  "close": 3797.1001,
-  "chg_pct": 0.32,
+  "date": "2026-12-09",
+  "close": 3801.8,
+  "chg_pct": 0.12,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 3858.800048828125
+   "date": "2026-12-10",
+   "price": 3797.5
   }
  },
  {
   "symbol": "CL=F",
   "name": "WTI原油期貨",
-  "date": "2026-12-08",
-  "close": 82.29,
-  "chg_pct": 0.86,
+  "date": "2026-12-09",
+  "close": 82.01,
+  "chg_pct": -0.34,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 82.3499984741211
+   "date": "2026-12-10",
+   "price": 82.16999816894531
   }
  },
  {
   "symbol": "BZ=F",
   "name": "布蘭特原油期貨",
-  "date": "2026-12-08",
-  "close": 90.75,
-  "chg_pct": 0.96,
+  "date": "2026-12-09",
+  "close": 89.7,
+  "chg_pct": -1.16,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 88.12999725341797
+   "date": "2026-12-10",
+   "price": 87.93000030517578
   }
  },
  {
   "symbol": "TWD=X",
   "name": "USD/TWD",
-  "date": "2026-12-08",
-  "close": 32.9648,
-  "chg_pct": -0.23,
+  "date": "2026-12-09",
+  "close": 32.9607,
+  "chg_pct": -0.01,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 32.99800109863281
+   "date": "2026-12-10",
+   "price": 33.03300094604492
   }
  },
  {
@@ -93,8 +93,8 @@
   "close": 47297.5195,
   "chg_pct": -0.22,
   "partial_latest": {
-   "date": "2026-12-09",
-   "price": 50135.71875
+   "date": "2026-12-10",
+   "price": 48580.62890625
   }
  }
 ]
