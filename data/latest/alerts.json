@@ -12,6 +12,18 @@
   "note": "超跌：觀察是否止跌"
  },
  {
+  "symbol": "CB",
+  "name": "Chubb Limited",
+  "group": "美股",
+  "type": "跌過頭",
+  "trend": "盤整/其他",
+  "close": 356.23,
+  "rail": 360.9926,
+  "m23": 373.6161,
+  "dist_pct": -1.32,
+  "note": "超跌：觀察是否止跌"
+ },
+ {
   "symbol": "6148.TWO",
   "name": "驊宏資",
   "group": "台股",
@@ -21,18 +33,6 @@
   "rail": 46.1,
   "m23": 51.1935,
   "dist_pct": -0.98,
-  "note": "超跌：觀察是否止跌"
- },
- {
-  "symbol": "BRK-B",
-  "name": "Berkshire Hathaway",
-  "group": "美股",
-  "type": "跌過頭",
-  "trend": "盤整/其他",
-  "close": 563.55,
-  "rail": 567.7456,
-  "m23": 578.4543,
-  "dist_pct": -0.74,
   "note": "超跌：觀察是否止跌"
  },
  {
@@ -48,52 +48,52 @@
   "note": "超跌：觀察是否止跌"
  },
  {
-  "symbol": "MDT",
-  "name": "Medtronic",
+  "symbol": "BRK-B",
+  "name": "Berkshire Hathaway",
   "group": "美股",
   "type": "跌過頭",
   "trend": "盤整/其他",
-  "close": 89.86,
-  "rail": 90.0522,
-  "m23": 97.5978,
-  "dist_pct": -0.21,
+  "close": 560.72,
+  "rail": 561.0783,
+  "m23": 577.8226,
+  "dist_pct": -0.06,
   "note": "超跌：觀察是否止跌"
  },
  {
-  "symbol": "KDP",
-  "name": "Keurig Dr Pepper",
+  "symbol": "TMO",
+  "name": "Thermo Fisher Scientific",
   "group": "美股",
   "type": "跌過頭",
   "trend": "盤整/其他",
-  "close": 33.09,
-  "rail": 32.9843,
-  "m23": 35.3,
-  "dist_pct": 0.32,
+  "close": 671.34,
+  "rail": 666.7252,
+  "m23": 693.473,
+  "dist_pct": 0.69,
   "note": "超跌：觀察是否止跌"
  },
  {
-  "symbol": "ROST",
-  "name": "Ross Stores",
+  "symbol": "UBER",
+  "name": "Uber",
   "group": "美股",
   "type": "跌過頭",
-  "trend": "盤整/其他",
-  "close": 189.96,
-  "rail": 189.2822,
-  "m23": 217.6691,
-  "dist_pct": 0.36,
-  "note": "超跌：觀察是否止跌"
+  "trend": "空頭",
+  "close": 60.37,
+  "rail": 59.9509,
+  "m23": 65.847,
+  "dist_pct": 0.7,
+  "note": "空頭超跌：反彈風險高，空單勿追、可考慮回補"
  },
  {
-  "symbol": "WMT",
-  "name": "Walmart",
+  "symbol": "LLY",
+  "name": "Lilly (Eli)",
   "group": "美股",
   "type": "跌過頭",
-  "trend": "盤整/其他",
-  "close": 124.62,
-  "rail": 123.9896,
-  "m23": 127.6126,
-  "dist_pct": 0.51,
-  "note": "超跌：觀察是否止跌"
+  "trend": "長多",
+  "close": 1374.86,
+  "rail": 1362.2574,
+  "m23": 1401.1891,
+  "dist_pct": 0.93,
+  "note": "長多拉回到極端下軌：留意止跌後的買點"
  },
  {
   "symbol": "NG=F",
@@ -106,6 +106,18 @@
   "m23": 3.405,
   "dist_pct": 0.05,
   "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "NFLX",
+  "name": "Netflix",
+  "group": "美股",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 61.89,
+  "rail": 62.1578,
+  "m23": 60.27,
+  "dist_pct": -0.43,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
  },
  {
   "symbol": "GC=F",
