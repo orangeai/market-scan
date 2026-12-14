@@ -1,6 +1,6 @@
 {
- "generated_at_taipei": "2026-12-12 23:21",
- "generated_at_utc": "2026-12-12 15:21",
+ "generated_at_taipei": "2026-12-14 14:30",
+ "generated_at_utc": "2026-12-14 06:30",
  "data_source": "Yahoo Finance(yfinance),日K 為分割調整、未還原除權息",
  "universe_sources": {
   "tw_listed": "TWSE OpenAPI STOCK_DAY_ALL",
@@ -13,8 +13,8 @@
  "failed_daily": [],
  "failed_60m": [],
  "last_bar_date_by_group": {
-  "加密貨幣": "2026-12-11",
-  "台股": "2026-12-11",
+  "加密貨幣": "2026-12-12",
+  "台股": "2026-12-14",
   "外匯": "2026-12-11",
   "指數": "2026-12-11",
   "期貨商品": "2026-12-11",
@@ -24,7 +24,7 @@
  "chips_last_date": "2026-12-11",
  "expected_chips_date": "2026-12-11",
  "expected_last_date": {
-  "台股": "2026-12-11",
+  "台股": "2026-12-14",
   "美股": "2026-12-11"
  },
  "stale_warning": {},
@@ -33,56 +33,366 @@
   "patched_count": 0
  },
  "partial_bars_removed": {
+  "NQ=F": {
+   "date": "2026-12-14",
+   "price": 26410.25
+  },
+  "ES=F": {
+   "date": "2026-12-14",
+   "price": 7105.0
+  },
+  "YM=F": {
+   "date": "2026-12-14",
+   "price": 49688.0
+  },
+  "GC=F": {
+   "date": "2026-12-14",
+   "price": 3727.300048828125
+  },
+  "SI=F": {
+   "date": "2026-12-14",
+   "price": 43.2400016784668
+  },
+  "HG=F": {
+   "date": "2026-12-14",
+   "price": 5.38100004196167
+  },
+  "PL=F": {
+   "date": "2026-12-14",
+   "price": 1276.800048828125
+  },
+  "CL=F": {
+   "date": "2026-12-14",
+   "price": 77.87000274658203
+  },
+  "BZ=F": {
+   "date": "2026-12-14",
+   "price": 83.79000091552734
+  },
+  "NG=F": {
+   "date": "2026-12-14",
+   "price": 3.9590001106262207
+  },
+  "ZS=F": {
+   "date": "2026-12-14",
+   "price": 1262.5
+  },
+  "ZC=F": {
+   "date": "2026-12-14",
+   "price": 443.75
+  },
+  "ZW=F": {
+   "date": "2026-12-14",
+   "price": 558.5
+  },
+  "EURUSD=X": {
+   "date": "2026-12-14",
+   "price": 1.078399658203125
+  },
+  "JPY=X": {
+   "date": "2026-12-14",
+   "price": 161.5800018310547
+  },
+  "GBPUSD=X": {
+   "date": "2026-12-14",
+   "price": 1.291122317314148
+  },
   "AUDUSD=X": {
-   "date": "2026-12-12",
-   "price": 0.6526136994361877
+   "date": "2026-12-14",
+   "price": 0.6515931487083435
+  },
+  "TWD=X": {
+   "date": "2026-12-14",
+   "price": 33.05699920654297
+  },
+  "DX-Y.NYB": {
+   "date": "2026-12-14",
+   "price": 105.56400299072266
   },
   "BTC-USD": {
-   "date": "2026-12-12",
-   "price": 48187.73046875
+   "date": "2026-12-14",
+   "price": 47499.12109375
   },
   "ETH-USD": {
-   "date": "2026-12-12",
-   "price": 1475.9300537109375
+   "date": "2026-12-14",
+   "price": 1484.449951171875
   },
   "SOL-USD": {
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "price": 58.099998474121094
   },
   "XRP-USD": {
-   "date": "2026-12-12",
-   "price": 0.7850000262260437
+   "date": "2026-12-14",
+   "price": 0.7874000072479248
   },
   "BNB-USD": {
-   "date": "2026-12-12",
-   "price": 452.6300048828125
+   "date": "2026-12-14",
+   "price": 447.04998779296875
   },
   "DOGE-USD": {
-   "date": "2026-12-12",
-   "price": 0.04800000041723251
+   "date": "2026-12-14",
+   "price": 0.04822000116109848
   },
   "ADA-USD": {
-   "date": "2026-12-12",
-   "price": 0.12574000656604767
+   "date": "2026-12-14",
+   "price": 0.12592999637126923
   },
   "TRX-USD": {
-   "date": "2026-12-12",
-   "price": 0.2725077271461487
+   "date": "2026-12-14",
+   "price": 0.27737560868263245
   },
   "AVAX-USD": {
-   "date": "2026-12-12",
-   "price": 5.808000087738037
+   "date": "2026-12-14",
+   "price": 5.793000221252441
   },
   "LINK-USD": {
-   "date": "2026-12-12",
-   "price": 7.2170000076293945
+   "date": "2026-12-14",
+   "price": 7.336999893188477
+  }
+ },
+ "futures_roll": {
+  "BZ=F": {
+   "method": "yahoo_continuous",
+   "note": "Yahoo 無個別合約資料，換月跳空未處理"
+  },
+  "NQ=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "NQZ26.CME",
+   "rolls": [
+    {
+     "date": "2026-09-14",
+     "from": "yahoo_continuous",
+     "to": "NQZ26.CME",
+     "spread": 297.25
+    }
+   ]
+  },
+  "ES=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "ESZ26.CME",
+   "rolls": [
+    {
+     "date": "2026-09-14",
+     "from": "yahoo_continuous",
+     "to": "ESZ26.CME",
+     "spread": 67.75
+    }
+   ]
+  },
+  "YM=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "YMH27.CBT",
+   "rolls": [
+    {
+     "date": "2026-09-14",
+     "from": "yahoo_continuous",
+     "to": "YMZ26.CBT",
+     "spread": 417.0
+    },
+    {
+     "date": "2026-12-14",
+     "from": "YMZ26.CBT",
+     "to": "YMH27.CBT",
+     "spread": 404.0
+    }
+   ]
+  },
+  "GC=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "GCG27.CMX",
+   "rolls": [
+    {
+     "date": "2026-07-29",
+     "from": "yahoo_continuous",
+     "to": "GCZ26.CMX",
+     "spread": 59.900146
+    },
+    {
+     "date": "2026-11-25",
+     "from": "GCZ26.CMX",
+     "to": "GCG27.CMX",
+     "spread": 29.200195
+    }
+   ]
+  },
+  "SI=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "SIH27.CMX",
+   "rolls": [
+    {
+     "date": "2026-10-15",
+     "from": "yahoo_continuous",
+     "to": "SIZ26.CMX",
+     "spread": 0.327
+    },
+    {
+     "date": "2026-11-25",
+     "from": "SIZ26.CMX",
+     "to": "SIH27.CMX",
+     "spread": 0.469997
+    }
+   ]
+  },
+  "HG=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "HGH27.CMX",
+   "rolls": [
+    {
+     "date": "2026-10-15",
+     "from": "yahoo_continuous",
+     "to": "HGZ26.CMX",
+     "spread": 0.049
+    },
+    {
+     "date": "2026-11-24",
+     "from": "HGZ26.CMX",
+     "to": "HGH27.CMX",
+     "spread": 0.088
+    }
+   ]
+  },
+  "PL=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "PLF27.NYM",
+   "rolls": [
+    {
+     "date": "2026-10-30",
+     "from": "yahoo_continuous",
+     "to": "PLF27.NYM",
+     "spread": -1.5
+    }
+   ]
+  },
+  "CL=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "CLF27.NYM",
+   "rolls": [
+    {
+     "date": "2026-11-18",
+     "from": "yahoo_continuous",
+     "to": "CLF27.NYM",
+     "spread": -1.360001
+    }
+   ]
+  },
+  "NG=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "NGF27.NYM",
+   "rolls": [
+    {
+     "date": "2026-11-20",
+     "from": "yahoo_continuous",
+     "to": "NGF27.NYM",
+     "spread": 0.413
+    }
+   ],
+   "failed_contracts": [
+    "NGZ26.NYM"
+   ]
+  },
+  "ZS=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "ZSF27.CBT",
+   "rolls": [
+    {
+     "date": "2026-10-26",
+     "from": "yahoo_continuous",
+     "to": "ZSF27.CBT",
+     "spread": 12.0
+    }
+   ]
+  },
+  "ZC=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "ZCH27.CBT",
+   "rolls": [
+    {
+     "date": "2026-08-03",
+     "from": "yahoo_continuous",
+     "to": "ZCZ26.CBT",
+     "spread": 23.25
+    },
+    {
+     "date": "2026-11-19",
+     "from": "ZCZ26.CBT",
+     "to": "ZCH27.CBT",
+     "spread": 13.0
+    }
+   ]
+  },
+  "ZW=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "ZWH27.CBT",
+   "rolls": [
+    {
+     "date": "2026-08-13",
+     "from": "yahoo_continuous",
+     "to": "ZWZ26.CBT",
+     "spread": 17.0
+    },
+    {
+     "date": "2026-11-16",
+     "from": "ZWZ26.CBT",
+     "to": "ZWH27.CBT",
+     "spread": 13.5
+    }
+   ]
+  },
+  "KC=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "KCH27.NYB",
+   "rolls": [
+    {
+     "date": "2026-08-07",
+     "from": "yahoo_continuous",
+     "to": "KCZ26.NYB",
+     "spread": -15.549988
+    },
+    {
+     "date": "2026-11-09",
+     "from": "KCZ26.NYB",
+     "to": "KCH27.NYB",
+     "spread": -8.350006
+    }
+   ]
+  },
+  "SB=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "SBH27.NYB",
+   "rolls": [
+    {
+     "date": "2026-09-09",
+     "from": "yahoo_continuous",
+     "to": "SBH27.NYB",
+     "spread": 0.99
+    }
+   ]
+  },
+  "CC=F": {
+   "method": "volume_roll_back_adjusted",
+   "active": "CCH27.NYB",
+   "rolls": [
+    {
+     "date": "2026-08-07",
+     "from": "yahoo_continuous",
+     "to": "CCZ26.NYB",
+     "spread": 107.0
+    },
+    {
+     "date": "2026-11-05",
+     "from": "CCZ26.NYB",
+     "to": "CCH27.NYB",
+     "spread": 100.0
+    }
+   ]
   }
  },
  "notes": [
   "期貨、外匯、加密貨幣若最後一根日K尚未收完，已移除不納入判斷，最新價見 partial_bars_removed。",
   "台股最新一日若 Yahoo 未更新，會以證交所/櫃買中心 OpenAPI 官方收盤資料補上(tw_official_patch)。",
   "週K 由日K 合併(週五為一週結束);週一至週四執行時，最後一根週K 為本週未完成的週K。",
-  "外匯無真實成交量，量能相關訊號一律不適用;期貨成交量受換月影響，僅供參考。",
+  "外匯無真實成交量，量能相關訊號一律不適用。",
+  "期貨(=F)已改用個別合約自建連續月：主力合約依成交量換月、只往後換，換月前的歷史以價差回溯調整(Panama),成交量為主力合約的量;目前合約與換月日見 futures_roll。個別合約資料只有約 1 年，更早的歷史仍是 Yahoo 連續代號(舊換月跳空未處理);BZ=F 布蘭特 Yahoo 無個別合約，維持原樣。",
   "60分K 時間為台北時間。",
   "chips:台股三大法人(股)與融資融券(張),由 scan.chips 每晚 21:40 更新（23:20 補跑），掃描時使用前一交易日為止的資料;目前僅顯示、未計分。",
   "stale_warning 會標示：日K 早於預期、觀察池被略過或改用備用清單、籌碼早於應公布日（14:30 的掃描只預期前一交易日；約 21:00 後才預期當天）。",
