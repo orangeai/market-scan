@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import numpy as np
 import pandas as pd
 
-from . import chips, fetch, indicators, screens, twse, universe
+from . import chips, fetch, futures, indicators, screens, twse, universe
 
 log = logging.getLogger("scan")
 TPE = ZoneInfo("Asia/Taipei")
@@ -161,6 +161,10 @@ def main():
     daily.update(tw_daily)
     log.info("official TW patch: %s; patched %d", official_note, len(patched))
 
+    # ---- 期貨：改用個別合約依成交量換月、回溯調整(Yahoo 連續代號到期月會卡在沒量的舊合約) ----
+    fut_info = futures.apply_daily(daily, fetch.download, now_utc.date())
+    log.info("futures roll: %s", {s: i.get("active") for s, i in fut_info.items()})
+
     # ---- 移除未收完的最後一根 -------------------------------------------------
     partial_info = {}
     now_ny = now_utc.astimezone(NY)
@@ -260,6 +264,7 @@ def main():
     # ---- 60 分 K(候選 + 關鍵指標) ---------------------------------------------
     bar_syms = list(dict.fromkeys(picked + [s for s in universe.KEY_SYMBOLS if s in enriched]))
     intraday, failed_60m = fetch.download(bar_syms, period="60d", interval="60m", chunk=20)
+    futures.apply_intraday(intraday, {s: i for s, i in fut_info.items() if s in bar_syms}, fetch.download)
 
     # ---- 輸出 -----------------------------------------------------------------
     bars_dir = latest / "bars"
@@ -286,6 +291,9 @@ def main():
                       "h60": f"bars/{safe(s)}_60m.csv" if s in intraday else None}
         if s in partial_info:
             d["partial_latest"] = partial_info[s]
+        if s in fut_info:
+            d["futures_contract"] = {"active": fut_info[s].get("active"), "method": fut_info[s].get("method"),
+                                     "roll_dates": fut_info[s].get("roll_dates", [])}
         return d
 
     candidates = [card(s) for s in picked]
@@ -378,11 +386,14 @@ def main():
         "stale_warning": stale,
         "tw_official_patch": {"note": official_note, "patched_count": len(patched)},
         "partial_bars_removed": partial_info,
+        "futures_roll": {k: {kk: v.get(kk) for kk in ("method", "active", "rolls", "note", "failed_contracts", "error")
+                             if v.get(kk) not in (None, [])} for k, v in fut_info.items()},
         "notes": [
             "期貨、外匯、加密貨幣若最後一根日K尚未收完，已移除不納入判斷，最新價見 partial_bars_removed。",
             "台股最新一日若 Yahoo 未更新，會以證交所/櫃買中心 OpenAPI 官方收盤資料補上(tw_official_patch)。",
             "週K 由日K 合併(週五為一週結束);週一至週四執行時，最後一根週K 為本週未完成的週K。",
-            "外匯無真實成交量，量能相關訊號一律不適用;期貨成交量受換月影響，僅供參考。",
+            "外匯無真實成交量，量能相關訊號一律不適用。",
+            "期貨(=F)已改用個別合約自建連續月：主力合約依成交量換月、只往後換，換月前的歷史以價差回溯調整(Panama),成交量為主力合約的量;目前合約與換月日見 futures_roll。個別合約資料只有約 1 年，更早的歷史仍是 Yahoo 連續代號(舊換月跳空未處理);BZ=F 布蘭特 Yahoo 無個別合約，維持原樣。",
             "60分K 時間為台北時間。",
             "chips:台股三大法人(股)與融資融券(張),由 scan.chips 每晚 21:40 更新（23:20 補跑），掃描時使用前一交易日為止的資料;目前僅顯示、未計分。",
             "stale_warning 會標示：日K 早於預期、觀察池被略過或改用備用清單、籌碼早於應公布日（14:30 的掃描只預期前一交易日；約 21:00 後才預期當天）。",
