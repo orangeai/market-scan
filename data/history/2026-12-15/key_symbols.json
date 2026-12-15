@@ -1,0 +1,91 @@
+[
+ {
+  "symbol": "^TWII",
+  "name": "台灣加權指數",
+  "date": "2026-12-11",
+  "close": 36814.3906,
+  "chg_pct": -5.31,
+  "partial_latest": {
+   "date": "2026-12-15",
+   "price": 36102.83984375
+  }
+ },
+ {
+  "symbol": "^GSPC",
+  "name": "標普500指數",
+  "date": "2026-12-14",
+  "close": 6984.5801,
+  "chg_pct": -1.15,
+  "partial_latest": null
+ },
+ {
+  "symbol": "^IXIC",
+  "name": "那斯達克指數",
+  "date": "2026-12-14",
+  "close": 23308.75,
+  "chg_pct": -1.18,
+  "partial_latest": null
+ },
+ {
+  "symbol": "^SOX",
+  "name": "費城半導體指數",
+  "date": "2026-12-14",
+  "close": 8886.083,
+  "chg_pct": -3.07,
+  "partial_latest": null
+ },
+ {
+  "symbol": "NQ=F",
+  "name": "那斯達克100期貨(小那同步)",
+  "date": "2026-12-14",
+  "close": 26295.5,
+  "chg_pct": -1.14,
+  "partial_latest": null
+ },
+ {
+  "symbol": "GC=F",
+  "name": "黃金期貨",
+  "date": "2026-12-14",
+  "close": 3694.1001,
+  "chg_pct": -1.32,
+  "partial_latest": null
+ },
+ {
+  "symbol": "CL=F",
+  "name": "WTI原油期貨",
+  "date": "2026-12-14",
+  "close": 77.46,
+  "chg_pct": 0.34,
+  "partial_latest": null
+ },
+ {
+  "symbol": "BZ=F",
+  "name": "布蘭特原油期貨",
+  "date": "2026-12-14",
+  "close": 84.61,
+  "chg_pct": -0.19,
+  "partial_latest": null
+ },
+ {
+  "symbol": "TWD=X",
+  "name": "USD/TWD",
+  "date": "2026-12-14",
+  "close": 33.0444,
+  "chg_pct": 0.02,
+  "partial_latest": {
+   "date": "2026-12-15",
+   "price": 33.05799865722656
+  }
+ },
+ {
+  "symbol": "BTC-USD",
+  "name": "比特幣",
+  "date": "2026-12-13",
+  "close": 47585.7734,
+  "chg_pct": -0.03,
+  "partial_latest": {
+   "date": "2026-12-15",
+   "price": 45568.4296875
+  }
+ }
+]
