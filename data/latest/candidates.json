@@ -807,7 +807,7 @@
   },
   "partial_latest": {
    "date": "2026-12-16",
-   "price": 174.0
+   "price": 173.0
   }
  },
  {
@@ -1437,7 +1437,7 @@
   },
   "partial_latest": {
    "date": "2026-12-16",
-   "price": 33.13999938964844
+   "price": 33.17300033569336
   }
  },
  {
@@ -1599,7 +1599,7 @@
   "name": "小麥期貨",
   "group": "期貨商品",
   "date": "2026-12-15",
-  "close": 559.5,
+  "close": 559.75,
   "bars": 502,
   "has_volume": true,
   "direction": "空",
@@ -1634,7 +1634,7 @@
   "squeeze_fired": false,
   "ma_tangle": false,
   "volume_dry_up": false,
-  "range20_pct": 11.0366,
+  "range20_pct": 11.0317,
   "vcp": {
    "ok": false,
    "contractions": [
@@ -1656,33 +1656,33 @@
   "low20": 553.25,
   "high52w": 808.5,
   "low52w": 532.0,
-  "pct_from_52w_high": -30.7978,
+  "pct_from_52w_high": -30.7669,
   "ma": {
-   "MA5": 561.7,
-   "MA10": 573.5,
-   "MA20": 583.1125,
-   "MA50": 618.14,
-   "MA60": 633.2208,
-   "MA150": 662.6417,
-   "MA200": 655.2088
+   "MA5": 561.75,
+   "MA10": 573.525,
+   "MA20": 583.125,
+   "MA50": 618.145,
+   "MA60": 633.225,
+   "MA150": 662.6433,
+   "MA200": 655.21
   },
-  "rsi14": 27.3684,
+  "rsi14": 27.6149,
   "macd": {
-   "dif": -16.0923,
-   "dea": -15.2787,
-   "hist": -0.8136
+   "dif": -16.0724,
+   "dea": -15.2747,
+   "hist": -0.7976
   },
   "kd": {
-   "k": 10.7768,
-   "d": 13.2844
+   "k": 10.9662,
+   "d": 13.3476
   },
   "atr14": 12.9321,
-  "vol_ratio": 0.0296,
+  "vol_ratio": 0.0305,
   "rs_lead_recent": null,
   "extreme_rails": {
-   "m23": 585.5543,
-   "upper": 592.913,
-   "lower": 517.6196,
+   "m23": 585.5652,
+   "upper": 592.9239,
+   "lower": 517.6304,
    "touch_upper": false,
    "touch_lower": false
   },
@@ -1734,7 +1734,7 @@
   "breakout_failed": false,
   "stage": "蓄勢",
   "pivot": 553.25,
-  "dist_to_pivot_pct": -1.1171,
+  "dist_to_pivot_pct": -1.1612,
   "score": 11.0,
   "reasons": [
    "空頭結構",
@@ -1742,7 +1742,7 @@
    "相對強度百分位 18.8"
   ],
   "rs_pct_in_group": 18.8,
-  "ret63_pct": -24.82,
+  "ret63_pct": -24.79,
   "files": {
    "daily": "bars/ZW_F_D.csv",
    "weekly": "bars/ZW_F_W.csv",
@@ -1918,7 +1918,7 @@
   },
   "partial_latest": {
    "date": "2026-12-16",
-   "price": 0.6423019766807556
+   "price": 0.6427148580551147
   }
  },
  {
