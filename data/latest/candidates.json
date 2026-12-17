@@ -610,18 +610,18 @@
    "相對強度百分位 95.5"
   ],
   "chips": {
-   "date": "2026-12-16",
-   "foreign_lots": -825,
+   "date": "2026-12-17",
+   "foreign_lots": 612,
    "trust_lots": 0,
-   "dealer_lots": -3,
-   "foreign_streak": -4,
+   "dealer_lots": 1,
+   "foreign_streak": 1,
    "trust_streak": 0,
-   "foreign_5d_pct_vol": -5.17,
+   "foreign_5d_pct_vol": -5.49,
    "trust_5d_pct_vol": 0.0,
-   "inst_5d_pct_vol": -5.18,
-   "margin_bal": 4105,
-   "margin_5d_chg_pct": 22.98,
-   "short_margin_ratio_pct": 14.67
+   "inst_5d_pct_vol": -5.55,
+   "margin_bal": 3985,
+   "margin_5d_chg_pct": 16.62,
+   "short_margin_ratio_pct": 14.18
   },
   "rs_pct_in_group": 95.5,
   "ret63_pct": 79.51,
@@ -928,18 +928,18 @@
    "相對強度百分位 84.9"
   ],
   "chips": {
-   "date": "2026-12-16",
-   "foreign_lots": -3494,
-   "trust_lots": 3666,
-   "dealer_lots": 976,
-   "foreign_streak": -1,
-   "trust_streak": 8,
-   "foreign_5d_pct_vol": 5.85,
-   "trust_5d_pct_vol": 4.95,
-   "inst_5d_pct_vol": 11.74,
-   "margin_bal": 1205,
-   "margin_5d_chg_pct": 26.18,
-   "short_margin_ratio_pct": 26.31
+   "date": "2026-12-17",
+   "foreign_lots": 1484,
+   "trust_lots": 84,
+   "dealer_lots": 58,
+   "foreign_streak": 1,
+   "trust_streak": 9,
+   "foreign_5d_pct_vol": 5.01,
+   "trust_5d_pct_vol": 4.77,
+   "inst_5d_pct_vol": 10.75,
+   "margin_bal": 872,
+   "margin_5d_chg_pct": 20.11,
+   "short_margin_ratio_pct": 35.32
   },
   "rs_pct_in_group": 84.9,
   "ret63_pct": 19.16,
@@ -1092,18 +1092,18 @@
    "相對強度百分位 84.4"
   ],
   "chips": {
-   "date": "2026-12-16",
-   "foreign_lots": 1166,
-   "trust_lots": -939,
-   "dealer_lots": 55,
-   "foreign_streak": 8,
-   "trust_streak": -5,
-   "foreign_5d_pct_vol": 51.2,
-   "trust_5d_pct_vol": -47.96,
-   "inst_5d_pct_vol": 3.49,
-   "margin_bal": 1311,
-   "margin_5d_chg_pct": -9.52,
-   "short_margin_ratio_pct": 0.23
+   "date": "2026-12-17",
+   "foreign_lots": 10,
+   "trust_lots": -244,
+   "dealer_lots": 86,
+   "foreign_streak": 9,
+   "trust_streak": -6,
+   "foreign_5d_pct_vol": 40.38,
+   "trust_5d_pct_vol": -39.65,
+   "inst_5d_pct_vol": 1.24,
+   "margin_bal": 1385,
+   "margin_5d_chg_pct": -6.55,
+   "short_margin_ratio_pct": 0.72
   },
   "rs_pct_in_group": 84.4,
   "ret63_pct": 17.67,
@@ -1419,7 +1419,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 33.099998474121094
+   "price": 33.11000061035156
   }
  },
  {
@@ -1583,7 +1583,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 0.643086850643158
+   "price": 0.6427561640739441
   }
  },
  {
@@ -1899,18 +1899,18 @@
    "相對強度百分位 74.9"
   ],
   "chips": {
-   "date": "2026-12-16",
-   "foreign_lots": -13,
-   "trust_lots": 542,
-   "dealer_lots": 107,
-   "foreign_streak": -3,
-   "trust_streak": 11,
-   "foreign_5d_pct_vol": -14.85,
-   "trust_5d_pct_vol": 20.06,
-   "inst_5d_pct_vol": 6.12,
-   "margin_bal": 1150,
-   "margin_5d_chg_pct": 13.08,
-   "short_margin_ratio_pct": 2.78
+   "date": "2026-12-17",
+   "foreign_lots": 1022,
+   "trust_lots": 196,
+   "dealer_lots": 121,
+   "foreign_streak": 1,
+   "trust_streak": 12,
+   "foreign_5d_pct_vol": -8.61,
+   "trust_5d_pct_vol": 20.83,
+   "inst_5d_pct_vol": 13.94,
+   "margin_bal": 1238,
+   "margin_5d_chg_pct": 23.31,
+   "short_margin_ratio_pct": 2.75
   },
   "rs_pct_in_group": 74.9,
   "ret63_pct": 3.07,
@@ -2068,18 +2068,18 @@
    "均線糾結"
   ],
   "chips": {
-   "date": "2026-12-16",
-   "foreign_lots": 272,
-   "trust_lots": -921,
-   "dealer_lots": 26,
-   "foreign_streak": 8,
-   "trust_streak": -2,
-   "foreign_5d_pct_vol": 10.15,
-   "trust_5d_pct_vol": -5.26,
-   "inst_5d_pct_vol": 4.81,
-   "margin_bal": 592,
-   "margin_5d_chg_pct": 5.9,
-   "short_margin_ratio_pct": 1.01
+   "date": "2026-12-17",
+   "foreign_lots": 97,
+   "trust_lots": -1070,
+   "dealer_lots": 9,
+   "foreign_streak": 9,
+   "trust_streak": -3,
+   "foreign_5d_pct_vol": 5.88,
+   "trust_5d_pct_vol": -13.09,
+   "inst_5d_pct_vol": -7.09,
+   "margin_bal": 623,
+   "margin_5d_chg_pct": 14.73,
+   "short_margin_ratio_pct": 0.96
   },
   "rs_pct_in_group": 62.6,
   "ret63_pct": -6.73,
@@ -2400,7 +2400,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 7109.0
+   "price": 7104.25
   },
   "futures_contract": {
    "active": "ESH27.CME",
