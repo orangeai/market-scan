@@ -544,7 +544,7 @@
    "d": 85.6209
   },
   "atr14": 2.1852,
-  "vol_ratio": 1.0168,
+  "vol_ratio": 1.0159,
   "rs_lead_recent": true,
   "extreme_rails": {
    "m23": 176.5,
@@ -607,7 +607,7 @@
    "趨勢7/7(完整趨勢模板)",
    "Pocket Pivot",
    "RS 領先(未計分)",
-   "相對強度百分位 96.1"
+   "相對強度百分位 95.5"
   ],
   "chips": {
    "date": "2026-12-16",
@@ -623,7 +623,7 @@
    "margin_5d_chg_pct": 22.98,
    "short_margin_ratio_pct": 14.67
   },
-  "rs_pct_in_group": 96.1,
+  "rs_pct_in_group": 95.5,
   "ret63_pct": 79.51,
   "files": {
    "daily": "bars/6199.TWO_D.csv",
@@ -1025,7 +1025,7 @@
    "d": 43.0995
   },
   "atr14": 28.8192,
-  "vol_ratio": 2.2609,
+  "vol_ratio": 2.2087,
   "rs_lead_recent": true,
   "extreme_rails": {
    "m23": 796.4348,
@@ -1098,9 +1098,9 @@
    "dealer_lots": 55,
    "foreign_streak": 8,
    "trust_streak": -5,
-   "foreign_5d_pct_vol": 51.08,
-   "trust_5d_pct_vol": -47.85,
-   "inst_5d_pct_vol": 3.48,
+   "foreign_5d_pct_vol": 51.2,
+   "trust_5d_pct_vol": -47.96,
+   "inst_5d_pct_vol": 3.49,
    "margin_bal": 1311,
    "margin_5d_chg_pct": -9.52,
    "short_margin_ratio_pct": 0.23
@@ -1419,7 +1419,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 33.06700134277344
+   "price": 33.099998474121094
   }
  },
  {
@@ -1583,7 +1583,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 0.6406971216201782
+   "price": 0.643086850643158
   }
  },
  {
@@ -2400,7 +2400,7 @@
   },
   "partial_latest": {
    "date": "2026-12-17",
-   "price": 7078.25
+   "price": 7109.0
   },
   "futures_contract": {
    "active": "ESH27.CME",
