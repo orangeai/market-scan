@@ -387,7 +387,7 @@
    "d": 83.5505
   },
   "atr14": 2.2434,
-  "vol_ratio": 1.1365,
+  "vol_ratio": 1.1349,
   "rs_lead_recent": true,
   "extreme_rails": {
    "m23": 177.087,
@@ -775,7 +775,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 33.13199996948242
+   "price": 33.09600067138672
   }
  },
  {
@@ -934,7 +934,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 550.5
+   "price": 550.25
   },
   "futures_contract": {
    "active": "ZWH27.CBT",
@@ -1105,7 +1105,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 0.6477522850036621
+   "price": 0.6470397710800171
   }
  },
  {
@@ -1572,7 +1572,7 @@
   "score": 10.0,
   "reasons": [
    "趨勢7/7(完整趨勢模板)",
-   "相對強度百分位 84.9"
+   "相對強度百分位 86.0"
   ],
   "chips": {
    "date": "2026-12-17",
@@ -1588,7 +1588,7 @@
    "margin_5d_chg_pct": 20.11,
    "short_margin_ratio_pct": 35.32
   },
-  "rs_pct_in_group": 84.9,
+  "rs_pct_in_group": 86.0,
   "ret63_pct": 20.21,
   "files": {
    "daily": "bars/2412.TW_D.csv",
@@ -1757,7 +1757,7 @@
    "margin_5d_chg_pct": 14.73,
    "short_margin_ratio_pct": 0.96
   },
-  "rs_pct_in_group": 66.5,
+  "rs_pct_in_group": 67.0,
   "ret63_pct": -6.51,
   "files": {
    "daily": "bars/2912.TW_D.csv",
@@ -2076,7 +2076,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 49317.0
+   "price": 49380.0
   },
   "futures_contract": {
    "active": "YMH27.CBT",
@@ -2397,7 +2397,7 @@
    "放量突破",
    "突破後曾跌回突破點/EMA20(未計分)",
    "觸及極端上軌(未計分)",
-   "相對強度百分位 82.1"
+   "相對強度百分位 83.2"
   ],
   "chips": {
    "date": "2026-12-17",
@@ -2413,7 +2413,7 @@
    "margin_5d_chg_pct": null,
    "short_margin_ratio_pct": 5.92
   },
-  "rs_pct_in_group": 82.1,
+  "rs_pct_in_group": 83.2,
   "ret63_pct": 15.19,
   "files": {
    "daily": "bars/3704.TW_D.csv",
