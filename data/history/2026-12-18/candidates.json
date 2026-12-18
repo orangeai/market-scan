@@ -775,7 +775,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 33.09600067138672
+   "price": 33.090999603271484
   }
  },
  {
@@ -934,7 +934,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 550.25
+   "price": 551.0
   },
   "futures_contract": {
    "active": "ZWH27.CBT",
@@ -1105,7 +1105,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 0.6470397710800171
+   "price": 0.6468304991722107
   }
  },
  {
@@ -2076,7 +2076,7 @@
   },
   "partial_latest": {
    "date": "2026-12-18",
-   "price": 49380.0
+   "price": 49333.0
   },
   "futures_contract": {
    "active": "YMH27.CBT",
