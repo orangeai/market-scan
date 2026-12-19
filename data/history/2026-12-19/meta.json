@@ -1,6 +1,6 @@
 {
- "generated_at_taipei": "2026-12-19 09:00",
- "generated_at_utc": "2026-12-19 01:00",
+ "generated_at_taipei": "2026-12-19 13:55",
+ "generated_at_utc": "2026-12-19 05:55",
  "data_source": "Yahoo Finance(yfinance),日K 為分割調整、未還原除權息",
  "universe_sources": {
   "tw_listed": "TWSE OpenAPI STOCK_DAY_ALL",
@@ -18,8 +18,8 @@
   "外匯": "2026-12-18",
   "指數": "2026-12-18",
   "期貨商品": "2026-12-18",
-  "美股": "2026-12-17",
-  "美股ETF": "2026-12-17"
+  "美股": "2026-12-18",
+  "美股ETF": "2026-12-18"
  },
  "chips_last_date": "2026-12-18",
  "expected_chips_date": "2026-12-18",
@@ -27,14 +27,20 @@
   "台股": "2026-12-18",
   "美股": "2026-12-18"
  },
- "stale_warning": {
-  "美股": "最後日期 2026-12-17 早於預期 2026-12-18(可能是假日，或資料源尚未更新)"
- },
+ "stale_warning": {},
  "tw_official_patch": {
   "note": "TWSE 1390 檔;TPEx 994 檔",
   "patched_count": 0
  },
  "partial_bars_removed": {
+  "EURUSD=X": {
+   "date": "2026-12-19",
+   "price": 1.066894292831421
+  },
+  "GBPUSD=X": {
+   "date": "2026-12-19",
+   "price": 1.2772045135498047
+  },
   "AUDUSD=X": {
    "date": "2026-12-19",
    "price": 0.6462453007698059
@@ -45,43 +51,43 @@
   },
   "BTC-USD": {
    "date": "2026-12-19",
-   "price": 46278.83984375
+   "price": 47066.44921875
   },
   "ETH-USD": {
    "date": "2026-12-19",
-   "price": 1545.7099609375
+   "price": 1566.5799560546875
   },
   "SOL-USD": {
    "date": "2026-12-19",
-   "price": 58.91999816894531
+   "price": 60.16999816894531
   },
   "XRP-USD": {
    "date": "2026-12-19",
-   "price": 0.77920001745224
+   "price": 0.7925999760627747
   },
   "BNB-USD": {
    "date": "2026-12-19",
-   "price": 447.3399963378906
+   "price": 453.17999267578125
   },
   "DOGE-USD": {
    "date": "2026-12-19",
-   "price": 0.04870999976992607
+   "price": 0.049639999866485596
   },
   "ADA-USD": {
    "date": "2026-12-19",
-   "price": 0.13269999623298645
+   "price": 0.13549000024795532
   },
   "TRX-USD": {
    "date": "2026-12-19",
-   "price": 0.28086307644844055
+   "price": 0.2820838689804077
   },
   "AVAX-USD": {
    "date": "2026-12-19",
-   "price": 6.125
+   "price": 6.145999908447266
   },
   "LINK-USD": {
    "date": "2026-12-19",
-   "price": 7.956999778747559
+   "price": 8.019000053405762
   }
  },
  "futures_roll": {
@@ -198,16 +204,8 @@
    ]
   },
   "PL=F": {
-   "method": "volume_roll_back_adjusted",
-   "active": "PLF27.NYM",
-   "rolls": [
-    {
-     "date": "2026-11-05",
-     "from": "yahoo_continuous",
-     "to": "PLF27.NYM",
-     "spread": -2.900024
-    }
-   ]
+   "method": "yahoo_continuous",
+   "note": "連續代號與個別合約對不上，維持 Yahoo 連續代號"
   },
   "CL=F": {
    "method": "volume_roll_back_adjusted",
@@ -220,10 +218,10 @@
      "spread": -1.360001
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-17",
      "from": "CLF27.NYM",
      "to": "CLG27.NYM",
-     "spread": -0.599998
+     "spread": -0.399994
     }
    ],
    "failed_contracts": [
@@ -256,10 +254,10 @@
      "spread": 12.0
     },
     {
-     "date": "2026-12-18",
+     "date": "2026-12-17",
      "from": "ZSF27.CBT",
      "to": "ZSH27.CBT",
-     "spread": -2.25
+     "spread": -7.25
     }
    ]
   },
