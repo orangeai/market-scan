@@ -1,0 +1,2414 @@
+[
+ {
+  "symbol": "DHR",
+  "name": "Danaher Corporation",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 234.16,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 7,
+   "total": 7,
+   "ok": true,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": false
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": true,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 7.2429,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    6.5,
+    7.6,
+    4.1
+   ],
+   "pivot": 232.6,
+   "last_low": 223.15,
+   "volume_dry_up": true,
+   "pivot_date": "2026-11-24"
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  "high20": 236.88,
+  "low20": 219.92,
+  "high52w": 242.8,
+  "low52w": 160.93,
+  "pct_from_52w_high": -3.5585,
+  "ma": {
+   "MA5": 226.658,
+   "MA10": 228.761,
+   "MA20": 227.8675,
+   "MA50": 228.81,
+   "MA60": 227.4147,
+   "MA150": 208.249,
+   "MA200": 202.7324
+  },
+  "rsi14": 56.7717,
+  "macd": {
+   "dif": 0.0371,
+   "dea": -0.108,
+   "hist": 0.1451
+  },
+  "kd": {
+   "k": 52.9892,
+   "d": 43.1223
+  },
+  "atr14": 5.8717,
+  "vol_ratio": 0.7667,
+  "rs_lead_recent": true,
+  "extreme_rails": {
+   "m23": 227.8961,
+   "upper": 243.8278,
+   "lower": 216.6917,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-21",
+    "price": 217.55,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-30",
+    "price": 238.46,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 222.96,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 237.95,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 219.92,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-24",
+    "price": 232.6,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 223.15,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 236.88,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 236.88,
+  "dist_to_pivot_pct": 1.1616,
+  "score": 15.0,
+  "reasons": [
+   "趨勢7/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "RS 領先(未計分)",
+   "Squeeze 剛發射",
+   "均線糾結",
+   "相對強度百分位 80.0"
+  ],
+  "rs_pct_in_group": 80.0,
+  "ret63_pct": 10.55,
+  "files": {
+   "daily": "bars/DHR_D.csv",
+   "weekly": "bars/DHR_W.csv",
+   "h60": "bars/DHR_60m.csv"
+  }
+ },
+ {
+  "symbol": "TMO",
+  "name": "Thermo Fisher Scientific",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 712.05,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 7,
+   "total": 7,
+   "ok": true,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": true,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 9.2311,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    8.2
+   ]
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  "high20": 717.64,
+  "low20": 651.91,
+  "high52w": 727.56,
+  "low52w": 435.27,
+  "pct_from_52w_high": -2.1318,
+  "ma": {
+   "MA5": 683.38,
+   "MA10": 691.659,
+   "MA20": 689.4505,
+   "MA50": 689.4052,
+   "MA60": 685.9937,
+   "MA150": 603.1674,
+   "MA200": 573.8397
+  },
+  "rsi14": 57.1888,
+  "macd": {
+   "dif": 0.2951,
+   "dea": 0.1889,
+   "hist": 0.1062
+  },
+  "kd": {
+   "k": 55.526,
+   "d": 43.373
+  },
+  "atr14": 20.228,
+  "vol_ratio": 1.0224,
+  "rs_lead_recent": true,
+  "extreme_rails": {
+   "m23": 689.5596,
+   "upper": 742.2039,
+   "lower": 652.4243,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-08",
+    "price": 635.32,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-21",
+    "price": 705.79,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-21",
+    "price": 661.3,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-29",
+    "price": 711.85,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 661.6,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 727.56,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 667.94,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-08",
+    "price": 717.64,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 717.64,
+  "dist_to_pivot_pct": 0.7851,
+  "score": 14.0,
+  "reasons": [
+   "趨勢7/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "RS 領先(未計分)",
+   "Squeeze 剛發射",
+   "均線糾結",
+   "相對強度百分位 76.7"
+  ],
+  "rs_pct_in_group": 76.7,
+  "ret63_pct": 9.3,
+  "files": {
+   "daily": "bars/TMO_D.csv",
+   "weekly": "bars/TMO_W.csv",
+   "h60": "bars/TMO_60m.csv"
+  }
+ },
+ {
+  "symbol": "6199.TWO",
+  "name": "天品",
+  "group": "台股",
+  "date": "2026-12-18",
+  "close": 183.5,
+  "bars": 486,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 7,
+   "total": 7,
+   "ok": true,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": false
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 8.4469,
+  "vcp": {
+   "ok": false,
+   "contractions": []
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  "high20": 185.0,
+  "low20": 168.0,
+  "high52w": 186.5,
+  "low52w": 87.1,
+  "pct_from_52w_high": -1.6086,
+  "ma": {
+   "MA5": 183.2,
+   "MA10": 182.1,
+   "MA20": 177.975,
+   "MA50": 165.99,
+   "MA60": 159.7333,
+   "MA150": 122.7807,
+   "MA200": 117.4975
+  },
+  "rsi14": 80.3368,
+  "macd": {
+   "dif": 5.5253,
+   "dea": 5.9301,
+   "hist": -0.4048
+  },
+  "kd": {
+   "k": 79.4097,
+   "d": 83.5505
+  },
+  "atr14": 2.2434,
+  "vol_ratio": 1.1349,
+  "rs_lead_recent": true,
+  "extreme_rails": {
+   "m23": 177.087,
+   "upper": 209.3565,
+   "lower": 181.4348,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-09-11",
+    "price": 89.8,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-14",
+    "price": 153.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-14",
+    "price": 134.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-20",
+    "price": 150.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-20",
+    "price": 134.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 171.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 156.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-14",
+    "price": 185.0,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 185.0,
+  "dist_to_pivot_pct": 0.8174,
+  "score": 13.0,
+  "reasons": [
+   "趨勢7/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "RS 領先(未計分)",
+   "均線糾結",
+   "相對強度百分位 96.1"
+  ],
+  "chips": {
+   "date": "2026-12-18",
+   "foreign_lots": -152,
+   "trust_lots": 0,
+   "dealer_lots": -5,
+   "foreign_streak": -1,
+   "trust_streak": 0,
+   "foreign_5d_pct_vol": -3.56,
+   "trust_5d_pct_vol": 0.0,
+   "inst_5d_pct_vol": -3.6,
+   "margin_bal": 4063,
+   "margin_5d_chg_pct": 15.92,
+   "short_margin_ratio_pct": 13.24
+  },
+  "rs_pct_in_group": 96.1,
+  "ret63_pct": 79.02,
+  "files": {
+   "daily": "bars/6199.TWO_D.csv",
+   "weekly": "bars/6199.TWO_W.csv",
+   "h60": "bars/6199.TWO_60m.csv"
+  }
+ },
+ {
+  "symbol": "WELL",
+  "name": "Welltower",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 254.45,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 7,
+   "total": 7,
+   "ok": true,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": false
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 7.7422,
+  "vcp": {
+   "ok": false,
+   "contractions": []
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-16"
+   ]
+  },
+  "high20": 258.29,
+  "low20": 238.59,
+  "high52w": 258.29,
+  "low52w": 181.47,
+  "pct_from_52w_high": -1.4867,
+  "ma": {
+   "MA5": 252.828,
+   "MA10": 253.031,
+   "MA20": 248.955,
+   "MA50": 242.41,
+   "MA60": 240.1215,
+   "MA150": 233.0846,
+   "MA200": 226.6973
+  },
+  "rsi14": 60.885,
+  "macd": {
+   "dif": 3.1321,
+   "dea": 3.1154,
+   "hist": 0.0167
+  },
+  "kd": {
+   "k": 60.2496,
+   "d": 63.3702
+  },
+  "atr14": 5.2508,
+  "vol_ratio": 1.0614,
+  "rs_lead_recent": true,
+  "extreme_rails": {
+   "m23": 248.5548,
+   "upper": 264.3826,
+   "lower": 235.517,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-08",
+    "price": 220.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-26",
+    "price": 240.94,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-28",
+    "price": 217.72,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 249.75,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-24",
+    "price": 238.59,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 251.26,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 240.35,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 258.23,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 258.29,
+  "dist_to_pivot_pct": 1.5091,
+  "score": 13.0,
+  "reasons": [
+   "趨勢7/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "RS 領先(未計分)",
+   "均線糾結",
+   "相對強度百分位 81.3"
+  ],
+  "rs_pct_in_group": 81.3,
+  "ret63_pct": 11.18,
+  "files": {
+   "daily": "bars/WELL_D.csv",
+   "weekly": "bars/WELL_W.csv",
+   "h60": "bars/WELL_60m.csv"
+  }
+ },
+ {
+  "symbol": "2412.TW",
+  "name": "中華電",
+  "group": "台股",
+  "date": "2026-12-18",
+  "close": 172.5,
+  "bars": 486,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 7,
+   "total": 7,
+   "ok": true,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 9.8551,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    6.4,
+    7.6
+   ],
+   "pivot": 170.5,
+   "last_low": 157.5,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-30"
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-18"
+   ]
+  },
+  "high20": 174.5,
+  "low20": 157.5,
+  "high52w": 174.5,
+  "low52w": 129.5,
+  "pct_from_52w_high": -1.1461,
+  "ma": {
+   "MA5": 171.7,
+   "MA10": 169.35,
+   "MA20": 166.35,
+   "MA50": 161.32,
+   "MA60": 158.6167,
+   "MA150": 147.0533,
+   "MA200": 144.21
+  },
+  "rsi14": 65.2871,
+  "macd": {
+   "dif": 3.1336,
+   "dea": 2.6271,
+   "hist": 0.5066
+  },
+  "kd": {
+   "k": 81.8962,
+   "d": 79.433
+  },
+  "atr14": 3.9856,
+  "vol_ratio": 0.8126,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 166.087,
+   "upper": 179.087,
+   "lower": 160.7391,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-05",
+    "price": 147.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-07",
+    "price": 144.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-05",
+    "price": 166.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 156.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 171.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 160.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 170.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-03",
+    "price": 157.5,
+    "type": "L"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 174.5,
+  "dist_to_pivot_pct": 1.1594,
+  "score": 12.0,
+  "reasons": [
+   "趨勢7/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "相對強度百分位 85.5"
+  ],
+  "chips": {
+   "date": "2026-12-18",
+   "foreign_lots": 2024,
+   "trust_lots": -320,
+   "dealer_lots": 391,
+   "foreign_streak": 2,
+   "trust_streak": -1,
+   "foreign_5d_pct_vol": 6.17,
+   "trust_5d_pct_vol": 4.07,
+   "inst_5d_pct_vol": 11.75,
+   "margin_bal": 867,
+   "margin_5d_chg_pct": 21.26,
+   "short_margin_ratio_pct": 34.72
+  },
+  "rs_pct_in_group": 85.5,
+  "ret63_pct": 20.21,
+  "files": {
+   "daily": "bars/2412.TW_D.csv",
+   "weekly": "bars/2412.TW_W.csv",
+   "h60": "bars/2412.TW_60m.csv"
+  }
+ },
+ {
+  "symbol": "TWD=X",
+  "name": "USD/TWD",
+  "group": "外匯",
+  "date": "2026-12-18",
+  "close": 33.0989,
+  "bars": 518,
+  "has_volume": false,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 6,
+   "total": 7,
+   "ok": false,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": false
+   }
+  },
+  "squeeze_on": true,
+  "squeeze_bars": 17,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": null,
+  "range20_pct": 1.7523,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    1.5
+   ]
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 33.299,
+  "low20": 32.719,
+  "high52w": 33.299,
+  "low52w": 31.1187,
+  "pct_from_52w_high": -0.6009,
+  "ma": {
+   "MA5": 33.0738,
+   "MA10": 33.037,
+   "MA20": 32.9921,
+   "MA50": 32.7612,
+   "MA60": 32.6061,
+   "MA150": 32.1606,
+   "MA200": 32.0426
+  },
+  "rsi14": 59.3795,
+  "macd": {
+   "dif": 0.0897,
+   "dea": 0.0973,
+   "hist": -0.0075
+  },
+  "kd": {
+   "k": 69.5337,
+   "d": 65.4902
+  },
+  "atr14": 0.1594,
+  "vol_ratio": null,
+  "rs_lead_recent": null,
+  "extreme_rails": {
+   "m23": 32.9874,
+   "upper": 33.7649,
+   "lower": 32.9215,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-20",
+    "price": 32.704,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-28",
+    "price": 32.3575,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 33.125,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-09",
+    "price": 32.67,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-19",
+    "price": 33.042,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 32.719,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 33.299,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-01",
+    "price": 32.809,
+    "type": "L"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 33.299,
+  "dist_to_pivot_pct": 0.6046,
+  "score": 11.0,
+  "reasons": [
+   "趨勢6/7(完整趨勢模板)",
+   "Squeeze 中(17根)",
+   "均線糾結",
+   "相對強度百分位 83.3"
+  ],
+  "rs_pct_in_group": 83.3,
+  "ret63_pct": 4.29,
+  "files": {
+   "daily": "bars/TWD_X_D.csv",
+   "weekly": "bars/TWD_X_W.csv",
+   "h60": "bars/TWD_X_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-19",
+   "price": 33.07099914550781
+  }
+ },
+ {
+  "symbol": "ZW=F",
+  "name": "小麥期貨",
+  "group": "期貨商品",
+  "date": "2026-12-18",
+  "close": 551.75,
+  "bars": 503,
+  "has_volume": true,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 2,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": false
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": true,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 12.2791,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    8.7,
+    6.2,
+    13.8,
+    6.4
+   ],
+   "pivot": 617.25,
+   "last_low": 577.5,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-11"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 608.5,
+  "low20": 540.75,
+  "high52w": 789.25,
+  "low52w": 515.0,
+  "pct_from_52w_high": -30.0919,
+  "ma": {
+   "MA5": 553.95,
+   "MA10": 562.175,
+   "MA20": 576.2375,
+   "MA50": 608.925,
+   "MA60": 624.5625,
+   "MA150": 650.745,
+   "MA200": 643.1662
+  },
+  "rsi14": 29.9065,
+  "macd": {
+   "dif": -16.7962,
+   "dea": -15.9054,
+   "hist": -0.8908
+  },
+  "kd": {
+   "k": 18.3326,
+   "d": 15.3324
+  },
+  "atr14": 13.1061,
+  "vol_ratio": 0.5924,
+  "rs_lead_recent": null,
+  "extreme_rails": {
+   "m23": 578.9565,
+   "upper": 586.3152,
+   "lower": 511.0217,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-01",
+    "price": 684.25,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-07",
+    "price": 720.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-09",
+    "price": 675.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-15",
+    "price": 694.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 598.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-11",
+    "price": 617.25,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 577.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 608.5,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 540.75,
+  "dist_to_pivot_pct": -1.9937,
+  "score": 11.0,
+  "reasons": [
+   "空頭結構",
+   "剛轉空",
+   "相對強度百分位 20.0"
+  ],
+  "rs_pct_in_group": 20.0,
+  "ret63_pct": -25.46,
+  "files": {
+   "daily": "bars/ZW_F_D.csv",
+   "weekly": "bars/ZW_F_W.csv",
+   "h60": "bars/ZW_F_60m.csv"
+  },
+  "futures_contract": {
+   "active": "ZWH27.CBT",
+   "method": "volume_roll_back_adjusted",
+   "roll_dates": [
+    "2026-11-16"
+   ]
+  }
+ },
+ {
+  "symbol": "AUDUSD=X",
+  "name": "AUD/USD",
+  "group": "外匯",
+  "date": "2026-12-18",
+  "close": 0.6446,
+  "bars": 518,
+  "has_volume": false,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 1,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": false,
+    "200日線上揚(對比20日前)": false,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": null,
+  "range20_pct": 4.7099,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    2.1,
+    3.3,
+    1.7,
+    7.2
+   ],
+   "pivot": 0.7068,
+   "last_low": 0.656,
+   "volume_dry_up": null,
+   "pivot_date": "2026-10-29"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 0.6681,
+  "low20": 0.6377,
+  "high52w": 0.7277,
+  "low52w": 0.6377,
+  "pct_from_52w_high": -11.4242,
+  "ma": {
+   "MA5": 0.6449,
+   "MA10": 0.6508,
+   "MA20": 0.657,
+   "MA50": 0.6785,
+   "MA60": 0.6816,
+   "MA150": 0.6962,
+   "MA200": 0.6995
+  },
+  "rsi14": 29.4151,
+  "macd": {
+   "dif": -0.0098,
+   "dea": -0.0091,
+   "hist": -0.0007
+  },
+  "kd": {
+   "k": 21.2185,
+   "d": 22.9815
+  },
+  "atr14": 0.0065,
+  "vol_ratio": null,
+  "rs_lead_recent": null,
+  "extreme_rails": {
+   "m23": 0.6587,
+   "upper": 0.6669,
+   "lower": 0.628,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-09-17",
+    "price": 0.7087,
+    "type": "L"
+   },
+   {
+    "date": "2026-09-21",
+    "price": 0.714,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-01",
+    "price": 0.6905,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-14",
+    "price": 0.7015,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-15",
+    "price": 0.6895,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-29",
+    "price": 0.7068,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-25",
+    "price": 0.656,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-27",
+    "price": 0.6681,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-16",
+   "bars_ago": 2,
+   "level": 0.6432,
+   "volume_confirmed": false
+  },
+  "breakout_failed": true,
+  "stage": "剛發動",
+  "pivot": 0.6432,
+  "dist_to_pivot_pct": -0.2172,
+  "score": 11.0,
+  "reasons": [
+   "空頭結構",
+   "跌破(無量能資料)",
+   "跌破後曾站回跌破點/EMA20(未計分)",
+   "均線糾結",
+   "相對強度百分位 16.7"
+  ],
+  "rs_pct_in_group": 16.7,
+  "ret63_pct": -9.45,
+  "files": {
+   "daily": "bars/AUDUSD_X_D.csv",
+   "weekly": "bars/AUDUSD_X_W.csv",
+   "h60": "bars/AUDUSD_X_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-19",
+   "price": 0.6462453007698059
+  }
+ },
+ {
+  "symbol": "CSCO",
+  "name": "Cisco",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 125.22,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 6,
+   "total": 7,
+   "ok": false,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": true,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 28.8692,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    12.7,
+    17.2,
+    12.8
+   ],
+   "pivot": 103.18,
+   "last_low": 89.99,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-12"
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  "high20": 124.49,
+  "low20": 89.99,
+  "high52w": 130.37,
+  "low52w": 72.8,
+  "pct_from_52w_high": -3.9503,
+  "ma": {
+   "MA5": 120.08,
+   "MA10": 117.416,
+   "MA20": 107.592,
+   "MA50": 106.0612,
+   "MA60": 106.7858,
+   "MA150": 112.0375,
+   "MA200": 105.3164
+  },
+  "rsi14": 72.12,
+  "macd": {
+   "dif": 5.4852,
+   "dea": 3.5203,
+   "hist": 1.9649
+  },
+  "kd": {
+   "k": 83.0011,
+   "d": 81.4214
+  },
+  "atr14": 4.8369,
+  "vol_ratio": 2.0303,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 106.0283,
+   "upper": 127.3335,
+   "lower": 91.2657,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-09-21",
+    "price": 111.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-09-22",
+    "price": 104.51,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-09",
+    "price": 118.65,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-22",
+    "price": 103.58,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-27",
+    "price": 112.7,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 93.35,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 103.18,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 89.99,
+    "type": "L"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-17",
+   "bars_ago": 0,
+   "level": 124.49,
+   "volume_confirmed": true
+  },
+  "breakout_failed": false,
+  "stage": "剛發動",
+  "pivot": 124.49,
+  "dist_to_pivot_pct": -0.583,
+  "score": 11.0,
+  "reasons": [
+   "趨勢6/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "放量突破",
+   "相對強度百分位 88.0"
+  ],
+  "rs_pct_in_group": 88.0,
+  "ret63_pct": 14.35,
+  "files": {
+   "daily": "bars/CSCO_D.csv",
+   "weekly": "bars/CSCO_W.csv",
+   "h60": "bars/CSCO_60m.csv"
+  }
+ },
+ {
+  "symbol": "JPM",
+  "name": "JPMorgan Chase",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 300.9,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 3,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": true,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 13.8983,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    10.4,
+    4.1,
+    7.4,
+    11.0
+   ],
+   "pivot": 347.2,
+   "last_low": 309.18,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-12"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 330.09,
+  "low20": 288.09,
+  "high52w": 366.5,
+  "low52w": 279.1,
+  "pct_from_52w_high": -17.899,
+  "ma": {
+   "MA5": 296.062,
+   "MA10": 304.034,
+   "MA20": 311.849,
+   "MA50": 327.0166,
+   "MA60": 328.2275,
+   "MA150": 334.1359,
+   "MA200": 325.6487
+  },
+  "rsi14": 37.1507,
+  "macd": {
+   "dif": -9.5231,
+   "dea": -7.8137,
+   "hist": -1.7094
+  },
+  "kd": {
+   "k": 21.0394,
+   "d": 17.6711
+  },
+  "atr14": 7.5458,
+  "vol_ratio": 1.2325,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 314.3156,
+   "upper": 337.9682,
+   "lower": 285.1017,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-07",
+    "price": 325.07,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-16",
+    "price": 344.4,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-23",
+    "price": 330.4,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-05",
+    "price": 359.8,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 333.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 347.2,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 309.18,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 329.91,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-15",
+   "bars_ago": 2,
+   "level": 292.86,
+   "volume_confirmed": true
+  },
+  "breakout_failed": true,
+  "stage": "剛發動",
+  "pivot": 292.86,
+  "dist_to_pivot_pct": -2.672,
+  "score": 11.0,
+  "reasons": [
+   "空頭結構",
+   "剛轉空",
+   "放量跌破",
+   "跌破後曾站回跌破點/EMA20(未計分)",
+   "相對強度百分位 28.0"
+  ],
+  "rs_pct_in_group": 28.0,
+  "ret63_pct": -13.95,
+  "files": {
+   "daily": "bars/JPM_D.csv",
+   "weekly": "bars/JPM_W.csv",
+   "h60": "bars/JPM_60m.csv"
+  }
+ },
+ {
+  "symbol": "2912.TW",
+  "name": "統一超",
+  "group": "台股",
+  "date": "2026-12-18",
+  "close": 201.0,
+  "bars": 486,
+  "has_volume": true,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 1,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": false,
+    "200日線上揚(對比20日前)": false,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": true,
+  "squeeze_bars": 3,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 4.9751,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    3.9,
+    9.2,
+    9.1,
+    4.3
+   ],
+   "pivot": 209.0,
+   "last_low": 200.0,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-30"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 210.5,
+  "low20": 199.0,
+  "high52w": 250.0,
+  "low52w": 199.0,
+  "pct_from_52w_high": -19.6,
+  "ma": {
+   "MA5": 202.7,
+   "MA10": 203.5,
+   "MA20": 204.15,
+   "MA50": 212.74,
+   "MA60": 212.65,
+   "MA150": 220.2067,
+   "MA200": 221.3325
+  },
+  "rsi14": 37.9989,
+  "macd": {
+   "dif": -2.7071,
+   "dea": -2.8489,
+   "hist": 0.1417
+  },
+  "kd": {
+   "k": 30.3798,
+   "d": 41.3163
+  },
+  "atr14": 3.9178,
+  "vol_ratio": 1.6138,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 204.8261,
+   "upper": 217.7174,
+   "lower": 187.0652,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-28",
+    "price": 220.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-02",
+    "price": 228.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 207.5,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-16",
+    "price": 219.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 199.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-30",
+    "price": 209.0,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 200.0,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 207.0,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 199.0,
+  "dist_to_pivot_pct": -0.995,
+  "score": 10.0,
+  "reasons": [
+   "空頭結構",
+   "Squeeze 中(3根)",
+   "均線糾結"
+  ],
+  "chips": {
+   "date": "2026-12-18",
+   "foreign_lots": 483,
+   "trust_lots": -963,
+   "dealer_lots": 71,
+   "foreign_streak": 10,
+   "trust_streak": -4,
+   "foreign_5d_pct_vol": 8.34,
+   "trust_5d_pct_vol": -21.08,
+   "inst_5d_pct_vol": -11.61,
+   "margin_bal": 626,
+   "margin_5d_chg_pct": 14.44,
+   "short_margin_ratio_pct": 0.96
+  },
+  "rs_pct_in_group": 67.0,
+  "ret63_pct": -6.51,
+  "files": {
+   "daily": "bars/2912.TW_D.csv",
+   "weekly": "bars/2912.TW_W.csv",
+   "h60": "bars/2912.TW_60m.csv"
+  }
+ },
+ {
+  "symbol": "DIA",
+  "name": "SPDR 道瓊 ETF",
+  "group": "美股ETF",
+  "date": "2026-12-17",
+  "close": 490.23,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 3,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": true,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": false,
+  "range20_pct": 7.8677,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    3.4,
+    2.5,
+    5.2,
+    9.0
+   ],
+   "pivot": 527.05,
+   "last_low": 479.4,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-12"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 514.18,
+  "low20": 475.61,
+  "high52w": 546.75,
+  "low52w": 450.44,
+  "pct_from_52w_high": -10.3374,
+  "ma": {
+   "MA5": 484.548,
+   "MA10": 494.142,
+   "MA20": 497.9315,
+   "MA50": 510.8658,
+   "MA60": 511.1053,
+   "MA150": 517.5175,
+   "MA200": 508.0642
+  },
+  "rsi14": 41.9969,
+  "macd": {
+   "dif": -7.2745,
+   "dea": -5.4376,
+   "hist": -1.8369
+  },
+  "kd": {
+   "k": 22.286,
+   "d": 24.0679
+  },
+  "atr14": 8.0212,
+  "vol_ratio": 1.0131,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 499.2761,
+   "upper": 515.9552,
+   "lower": 461.4822,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-01",
+    "price": 504.7,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-22",
+    "price": 528.45,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-30",
+    "price": 515.01,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-05",
+    "price": 536.6,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 508.66,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 527.05,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 479.4,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-02",
+    "price": 514.18,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": false
+  },
+  "breakout_failed": false,
+  "stage": "蓄勢",
+  "pivot": 475.61,
+  "dist_to_pivot_pct": -2.9823,
+  "score": 10.0,
+  "reasons": [
+   "空頭結構",
+   "剛轉空",
+   "均線糾結"
+  ],
+  "rs_pct_in_group": 66.7,
+  "ret63_pct": -4.97,
+  "files": {
+   "daily": "bars/DIA_D.csv",
+   "weekly": "bars/DIA_W.csv",
+   "h60": "bars/DIA_60m.csv"
+  }
+ },
+ {
+  "symbol": "3704.TW",
+  "name": "合勤控",
+  "group": "台股",
+  "date": "2026-12-18",
+  "close": 46.25,
+  "bars": 486,
+  "has_volume": true,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 6,
+   "total": 7,
+   "ok": false,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": false,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": true,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 40.1081,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    5.3,
+    5.0,
+    23.4,
+    20.0
+   ],
+   "pivot": 38.5,
+   "last_low": 30.8,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-17"
+  },
+  "pocket_pivot": {
+   "recent": true,
+   "dates": [
+    "2026-12-16",
+    "2026-12-17"
+   ]
+  },
+  "high20": 48.0,
+  "low20": 30.8,
+  "high52w": 51.4,
+  "low52w": 30.0,
+  "pct_from_52w_high": -10.0195,
+  "ma": {
+   "MA5": 44.96,
+   "MA10": 42.755,
+   "MA20": 38.69,
+   "MA50": 38.042,
+   "MA60": 38.41,
+   "MA150": 41.9263,
+   "MA200": 40.017
+  },
+  "rsi14": 66.7498,
+  "macd": {
+   "dif": 2.4747,
+   "dea": 1.4136,
+   "hist": 1.0612
+  },
+  "kd": {
+   "k": 79.0411,
+   "d": 79.7222
+  },
+  "atr14": 2.957,
+  "vol_ratio": 3.5889,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 38.05,
+   "upper": 48.337,
+   "lower": 30.213,
+   "touch_upper": true,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-01",
+    "price": 40.8,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-12",
+    "price": 38.65,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-16",
+    "price": 41.65,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-22",
+    "price": 39.55,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-28",
+    "price": 40.6,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-06",
+    "price": 31.1,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-17",
+    "price": 38.5,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-20",
+    "price": 30.8,
+    "type": "L"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-17",
+   "bars_ago": 1,
+   "level": 46.45,
+   "volume_confirmed": true
+  },
+  "breakout_failed": true,
+  "stage": "剛發動",
+  "pivot": 46.45,
+  "dist_to_pivot_pct": 0.4324,
+  "score": 10.0,
+  "reasons": [
+   "趨勢6/7(完整趨勢模板)",
+   "Pocket Pivot",
+   "放量突破",
+   "突破後曾跌回突破點/EMA20(未計分)",
+   "觸及極端上軌(未計分)",
+   "相對強度百分位 82.7"
+  ],
+  "chips": {
+   "date": "2026-12-18",
+   "foreign_lots": 2156,
+   "trust_lots": 2,
+   "dealer_lots": -127,
+   "foreign_streak": 2,
+   "trust_streak": 1,
+   "foreign_5d_pct_vol": 20.15,
+   "trust_5d_pct_vol": 0.01,
+   "inst_5d_pct_vol": 19.63,
+   "margin_bal": 9473,
+   "margin_5d_chg_pct": null,
+   "short_margin_ratio_pct": 5.89
+  },
+  "rs_pct_in_group": 82.7,
+  "ret63_pct": 15.19,
+  "files": {
+   "daily": "bars/3704.TW_D.csv",
+   "weekly": "bars/3704.TW_W.csv",
+   "h60": "bars/3704.TW_60m.csv"
+  }
+ },
+ {
+  "symbol": "CI",
+  "name": "Cigna",
+  "group": "美股",
+  "date": "2026-12-17",
+  "close": 253.76,
+  "bars": 500,
+  "has_volume": true,
+  "direction": "空",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 3,
+   "total": 7,
+   "ok": false,
+   "partial": false,
+   "checks": {
+    "收盤>150日線且>200日線": false,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": false,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": false,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": true,
+   "fresh": true,
+   "checks": {
+    "收盤<50日線": true,
+    "50日線下彎(對比10日前)": true,
+    "收盤<200日線": true,
+    "高點降低(lower high)": true
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": false,
+  "volume_dry_up": false,
+  "range20_pct": 16.6811,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    8.3,
+    12.7
+   ],
+   "pivot": 304.13,
+   "last_low": 265.48,
+   "volume_dry_up": false,
+   "pivot_date": "2026-11-12"
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 294.06,
+  "low20": 242.75,
+  "high52w": 318.05,
+  "low52w": 242.75,
+  "pct_from_52w_high": -20.2138,
+  "ma": {
+   "MA5": 253.012,
+   "MA10": 260.959,
+   "MA20": 266.0055,
+   "MA50": 284.6456,
+   "MA60": 282.5228,
+   "MA150": 282.9829,
+   "MA200": 281.0248
+  },
+  "rsi14": 33.2933,
+  "macd": {
+   "dif": -9.1206,
+   "dea": -7.6402,
+   "hist": -1.4804
+  },
+  "kd": {
+   "k": 16.5671,
+   "d": 14.0229
+  },
+  "atr14": 7.0799,
+  "vol_ratio": 1.6432,
+  "rs_lead_recent": false,
+  "extreme_rails": {
+   "m23": 269.5522,
+   "upper": 302.9322,
+   "lower": 238.2204,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-01",
+    "price": 262.85,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-22",
+    "price": 316.27,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-02",
+    "price": 291.93,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-05",
+    "price": 318.05,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-09",
+    "price": 291.57,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-12",
+    "price": 304.13,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-03",
+    "price": 265.48,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-07",
+    "price": 277.85,
+    "type": "H"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-16",
+   "bars_ago": 1,
+   "level": 249.51,
+   "volume_confirmed": true
+  },
+  "breakout_failed": true,
+  "stage": "剛發動",
+  "pivot": 249.51,
+  "dist_to_pivot_pct": -1.6748,
+  "score": 10.0,
+  "reasons": [
+   "空頭結構",
+   "剛轉空",
+   "放量跌破",
+   "跌破後曾站回跌破點/EMA20(未計分)"
+  ],
+  "rs_pct_in_group": 42.0,
+  "ret63_pct": -7.82,
+  "files": {
+   "daily": "bars/CI_D.csv",
+   "weekly": "bars/CI_W.csv",
+   "h60": "bars/CI_60m.csv"
+  }
+ },
+ {
+  "symbol": "DX-Y.NYB",
+  "name": "美元指數",
+  "group": "外匯",
+  "date": "2026-12-18",
+  "close": 106.441,
+  "bars": 504,
+  "has_volume": false,
+  "direction": "多",
+  "trend_long": {
+   "mode": "完整趨勢模板",
+   "passed": 6,
+   "total": 7,
+   "ok": false,
+   "partial": true,
+   "checks": {
+    "收盤>150日線且>200日線": true,
+    "150日線>200日線": true,
+    "200日線上揚(對比20日前)": true,
+    "50日線>150日線且>200日線": true,
+    "收盤>50日線": true,
+    "高於52週低點30%以上": false,
+    "距52週高點25%以內": true
+   }
+  },
+  "trend_short": {
+   "ok": false,
+   "fresh": false,
+   "checks": {
+    "收盤<50日線": false,
+    "50日線下彎(對比10日前)": false,
+    "收盤<200日線": false,
+    "高點降低(lower high)": false
+   }
+  },
+  "squeeze_on": false,
+  "squeeze_bars": 0,
+  "squeeze_fired": false,
+  "ma_tangle": true,
+  "volume_dry_up": null,
+  "range20_pct": 2.9782,
+  "vcp": {
+   "ok": false,
+   "contractions": [
+    0.8
+   ]
+  },
+  "pocket_pivot": {
+   "recent": false,
+   "dates": []
+  },
+  "high20": 106.65,
+  "low20": 103.48,
+  "high52w": 106.65,
+  "low52w": 95.55,
+  "pct_from_52w_high": -0.196,
+  "ma": {
+   "MA5": 106.1502,
+   "MA10": 105.5961,
+   "MA20": 104.9736,
+   "MA50": 103.3856,
+   "MA60": 103.1114,
+   "MA150": 101.2817,
+   "MA200": 100.7035
+  },
+  "rsi14": 69.2927,
+  "macd": {
+   "dif": 0.8542,
+   "dea": 0.7743,
+   "hist": 0.08
+  },
+  "kd": {
+   "k": 85.6022,
+   "d": 84.2318
+  },
+  "atr14": 0.6101,
+  "vol_ratio": null,
+  "rs_lead_recent": null,
+  "extreme_rails": {
+   "m23": 104.814,
+   "upper": 107.0057,
+   "lower": 103.9066,
+   "touch_upper": false,
+   "touch_lower": false
+  },
+  "swing_points": [
+   {
+    "date": "2026-10-14",
+    "price": 102.95,
+    "type": "H"
+   },
+   {
+    "date": "2026-10-22",
+    "price": 101.45,
+    "type": "L"
+   },
+   {
+    "date": "2026-10-28",
+    "price": 102.49,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-04",
+    "price": 101.1,
+    "type": "L"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 104.53,
+    "type": "H"
+   },
+   {
+    "date": "2026-11-23",
+    "price": 103.48,
+    "type": "L"
+   },
+   {
+    "date": "2026-12-04",
+    "price": 105.31,
+    "type": "H"
+   },
+   {
+    "date": "2026-12-10",
+    "price": 104.44,
+    "type": "L"
+   }
+  ],
+  "breakout": {
+   "found": true,
+   "date": "2026-12-16",
+   "bars_ago": 2,
+   "level": 106.11,
+   "volume_confirmed": false
+  },
+  "breakout_failed": true,
+  "stage": "剛發動",
+  "pivot": 106.11,
+  "dist_to_pivot_pct": -0.311,
+  "score": 10.0,
+  "reasons": [
+   "趨勢6/7(完整趨勢模板)",
+   "突破(無量能資料)",
+   "突破後曾跌回突破點/EMA20(未計分)",
+   "均線糾結",
+   "相對強度百分位 100.0"
+  ],
+  "rs_pct_in_group": 100.0,
+  "ret63_pct": 5.99,
+  "files": {
+   "daily": "bars/DX-Y.NYB_D.csv",
+   "weekly": "bars/DX-Y.NYB_W.csv",
+   "h60": "bars/DX-Y.NYB_60m.csv"
+  }
+ }
+]
