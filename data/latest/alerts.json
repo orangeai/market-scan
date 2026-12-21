@@ -24,18 +24,6 @@
   "note": "長多加速：已偏離均線，勿追高、可考慮分批停利"
  },
  {
-  "symbol": "6245.TWO",
-  "name": "立端",
-  "group": "台股",
-  "type": "漲過頭",
-  "trend": "長多",
-  "close": 154.0,
-  "rail": 143.5217,
-  "m23": 100.0087,
-  "dist_pct": 7.3,
-  "note": "長多加速：已偏離均線，勿追高、可考慮分批停利"
- },
- {
   "symbol": "2049.TW",
   "name": "上銀",
   "group": "台股",
@@ -144,18 +132,6 @@
   "note": "急漲：留意拉回"
  },
  {
-  "symbol": "ADA-USD",
-  "name": "Cardano",
-  "group": "加密貨幣",
-  "type": "漲過頭",
-  "trend": "空頭",
-  "close": 0.1337,
-  "rail": 0.131,
-  "m23": 0.1315,
-  "dist_pct": 2.06,
-  "note": "空頭急彈到極端上軌：留意反彈結束"
- },
- {
   "symbol": "ANET",
   "name": "Arista Networks",
   "group": "美股",
@@ -202,18 +178,6 @@
   "m23": 38.6935,
   "dist_pct": 0.91,
   "note": "急漲：留意拉回"
- },
- {
-  "symbol": "AVAX-USD",
-  "name": "Avalanche",
-  "group": "加密貨幣",
-  "type": "漲過頭",
-  "trend": "空頭",
-  "close": 6.1409,
-  "rail": 6.0857,
-  "m23": 5.9217,
-  "dist_pct": 0.91,
-  "note": "空頭急彈到極端上軌：留意反彈結束"
  },
  {
   "symbol": "6416.TW",
@@ -288,18 +252,6 @@
   "note": "急漲：留意拉回"
  },
  {
-  "symbol": "LINK-USD",
-  "name": "Chainlink",
-  "group": "加密貨幣",
-  "type": "漲過頭",
-  "trend": "盤整/其他",
-  "close": 7.9034,
-  "rail": 7.9948,
-  "m23": 7.8425,
-  "dist_pct": -1.14,
-  "note": "急漲：留意拉回"
- },
- {
   "symbol": "1590.TW",
   "name": "亞德客-KY",
   "group": "台股",
@@ -312,16 +264,16 @@
   "note": "空頭急彈到極端上軌：留意反彈結束"
  },
  {
-  "symbol": "ETH-USD",
-  "name": "以太幣",
+  "symbol": "LINK-USD",
+  "name": "Chainlink",
   "group": "加密貨幣",
   "type": "漲過頭",
-  "trend": "空頭",
-  "close": 1563.3582,
-  "rail": 1585.5549,
-  "m23": 1502.3325,
-  "dist_pct": -1.4,
-  "note": "空頭急彈到極端上軌：留意反彈結束"
+  "trend": "盤整/其他",
+  "close": 7.8571,
+  "rail": 8.0021,
+  "m23": 7.7773,
+  "dist_pct": -1.81,
+  "note": "急漲：留意拉回"
  },
  {
   "symbol": "3029.TW",
