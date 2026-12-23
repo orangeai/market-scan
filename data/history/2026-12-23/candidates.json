@@ -163,6 +163,10 @@
    "daily": "bars/ANET_D.csv",
    "weekly": "bars/ANET_W.csv",
    "h60": "bars/ANET_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 228.00999450683594
   }
  },
  {
@@ -645,6 +649,10 @@
    "daily": "bars/TMO_D.csv",
    "weekly": "bars/TMO_W.csv",
    "h60": "bars/TMO_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 722.0598754882812
   }
  },
  {
@@ -981,6 +989,10 @@
    "daily": "bars/AMZN_D.csv",
    "weekly": "bars/AMZN_W.csv",
    "h60": "bars/AMZN_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 272.7049865722656
   }
  },
  {
@@ -1307,6 +1319,10 @@
    "daily": "bars/BRK-B_D.csv",
    "weekly": "bars/BRK-B_W.csv",
    "h60": "bars/BRK-B_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 587.1300048828125
   }
  },
  {
@@ -1455,6 +1471,10 @@
    "daily": "bars/DIS_D.csv",
    "weekly": "bars/DIS_W.csv",
    "h60": "bars/DIS_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 134.03250122070312
   }
  },
  {
@@ -1606,6 +1626,10 @@
    "daily": "bars/PG_D.csv",
    "weekly": "bars/PG_W.csv",
    "h60": "bars/PG_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-23",
+   "price": 175.13999938964844
   }
  },
  {
@@ -1758,7 +1782,7 @@
   },
   "partial_latest": {
    "date": "2026-12-23",
-   "price": 33.051998138427734
+   "price": 33.058998107910156
   }
  },
  {
@@ -1917,7 +1941,7 @@
   },
   "partial_latest": {
    "date": "2026-12-23",
-   "price": 548.75
+   "price": 548.5
   },
   "futures_contract": {
    "active": "ZWH27.CBT",
@@ -2083,7 +2107,7 @@
   },
   "partial_latest": {
    "date": "2026-12-23",
-   "price": 0.6487187743186951
+   "price": 0.6488450169563293
   }
  },
  {
@@ -2245,7 +2269,7 @@
   },
   "partial_latest": {
    "date": "2026-12-23",
-   "price": 1271.0
+   "price": 1271.5
   },
   "futures_contract": {
    "active": "ZSH27.CBT",
