@@ -13,7 +13,10 @@
   "date": "2026-12-23",
   "close": 7378.4399,
   "chg_pct": 0.82,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-24",
+   "price": 7418.919921875
+  }
  },
  {
   "symbol": "^IXIC",
@@ -21,7 +24,10 @@
   "date": "2026-12-23",
   "close": 25028.9609,
   "chg_pct": 1.14,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-24",
+   "price": 25196.212890625
+  }
  },
  {
   "symbol": "^SOX",
@@ -29,7 +35,10 @@
   "date": "2026-12-23",
   "close": 9831.2695,
   "chg_pct": 1.75,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-24",
+   "price": 9837.814453125
+  }
  },
  {
   "symbol": "NQ=F",
@@ -39,7 +48,7 @@
   "chg_pct": 1.18,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 28227.0
+   "price": 28269.75
   }
  },
  {
@@ -50,7 +59,7 @@
   "chg_pct": 0.31,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 3651.89990234375
+   "price": 3647.39990234375
   }
  },
  {
@@ -61,7 +70,7 @@
   "chg_pct": -3.62,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 80.4000015258789
+   "price": 80.55000305175781
   }
  },
  {
@@ -72,7 +81,7 @@
   "chg_pct": -3.46,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 87.68000030517578
+   "price": 87.70999908447266
   }
  },
  {
@@ -83,7 +92,7 @@
   "chg_pct": 0.19,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 32.98099899291992
+   "price": 32.965999603271484
   }
  },
  {
@@ -94,7 +103,7 @@
   "chg_pct": -2.05,
   "partial_latest": {
    "date": "2026-12-24",
-   "price": 48597.01953125
+   "price": 48378.62890625
   }
  }
 ]
