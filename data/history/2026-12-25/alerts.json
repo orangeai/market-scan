@@ -48,6 +48,18 @@
   "note": "空頭急彈到極端上軌：留意反彈結束"
  },
  {
+  "symbol": "BTC-USD",
+  "name": "比特幣",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 49187.4961,
+  "rail": 48484.5868,
+  "m23": 47284.0294,
+  "dist_pct": 1.45,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
+ },
+ {
   "symbol": "3706.TW",
   "name": "神達",
   "group": "台股",
@@ -120,6 +132,18 @@
   "note": "急漲：留意拉回"
  },
  {
+  "symbol": "SOL-USD",
+  "name": "Solana",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 61.2576,
+  "rail": 61.0533,
+  "m23": 59.2457,
+  "dist_pct": 0.33,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
+ },
+ {
   "symbol": "2316.TW",
   "name": "楠梓電",
   "group": "台股",
@@ -156,6 +180,18 @@
   "note": "急漲：留意拉回"
  },
  {
+  "symbol": "LINK-USD",
+  "name": "Chainlink",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 7.9385,
+  "rail": 7.9595,
+  "m23": 7.556,
+  "dist_pct": -0.26,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
+ },
+ {
   "symbol": "F",
   "name": "Ford Motor Company",
   "group": "美股",
@@ -166,6 +202,18 @@
   "m23": 11.9222,
   "dist_pct": -0.3,
   "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "XRP-USD",
+  "name": "XRP",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "空頭",
+  "close": 0.8122,
+  "rail": 0.8161,
+  "m23": 0.7813,
+  "dist_pct": -0.48,
+  "note": "空頭急彈到極端上軌：留意反彈結束"
  },
  {
   "symbol": "SCHW",
@@ -190,6 +238,42 @@
   "m23": 429.5,
   "dist_pct": -0.75,
   "note": "長多加速：已偏離均線，勿追高、可考慮分批停利"
+ },
+ {
+  "symbol": "ADA-USD",
+  "name": "Cardano",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 0.1312,
+  "rail": 0.1322,
+  "m23": 0.1277,
+  "dist_pct": -0.76,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "ETH-USD",
+  "name": "以太幣",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 1559.9957,
+  "rail": 1572.1807,
+  "m23": 1474.8758,
+  "dist_pct": -0.78,
+  "note": "急漲：留意拉回"
+ },
+ {
+  "symbol": "AVAX-USD",
+  "name": "Avalanche",
+  "group": "加密貨幣",
+  "type": "漲過頭",
+  "trend": "盤整/其他",
+  "close": 5.9769,
+  "rail": 6.0641,
+  "m23": 5.7833,
+  "dist_pct": -1.44,
+  "note": "急漲：留意拉回"
  },
  {
   "symbol": "3596.TW",
