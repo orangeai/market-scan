@@ -1446,6 +1446,10 @@
    "daily": "bars/TWD_X_D.csv",
    "weekly": "bars/TWD_X_W.csv",
    "h60": "bars/TWD_X_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-26",
+   "price": 32.983001708984375
   }
  },
  {
