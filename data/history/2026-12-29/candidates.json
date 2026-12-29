@@ -141,23 +141,23 @@
    "Pocket Pivot",
    "均線糾結",
    "量縮",
-   "相對強度百分位 84.9"
+   "相對強度百分位 84.4"
   ],
   "chips": {
-   "date": "2026-12-28",
-   "foreign_lots": 777,
-   "trust_lots": -3097,
-   "dealer_lots": 484,
-   "foreign_streak": 1,
-   "trust_streak": -2,
-   "foreign_5d_pct_vol": 15.44,
-   "trust_5d_pct_vol": -2.93,
-   "inst_5d_pct_vol": 14.57,
-   "margin_bal": 823,
-   "margin_5d_chg_pct": -5.07,
-   "short_margin_ratio_pct": 35.24
+   "date": "2026-12-29",
+   "foreign_lots": 2566,
+   "trust_lots": -4334,
+   "dealer_lots": 497,
+   "foreign_streak": 2,
+   "trust_streak": -3,
+   "foreign_5d_pct_vol": 9.38,
+   "trust_5d_pct_vol": -9.55,
+   "inst_5d_pct_vol": 2.23,
+   "margin_bal": 705,
+   "margin_5d_chg_pct": -18.78,
+   "short_margin_ratio_pct": 43.69
   },
-  "rs_pct_in_group": 84.9,
+  "rs_pct_in_group": 84.4,
   "ret63_pct": 18.62,
   "files": {
    "daily": "bars/2412.TW_D.csv",
@@ -313,6 +313,10 @@
    "daily": "bars/AMGN_D.csv",
    "weekly": "bars/AMGN_W.csv",
    "h60": "bars/AMGN_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 475.5199890136719
   }
  },
  {
@@ -466,23 +470,23 @@
    "VCP [np.float64(32.7), np.float64(11.9)]%",
    "Pocket Pivot",
    "放量突破",
-   "相對強度百分位 74.3"
+   "相對強度百分位 73.9"
   ],
   "chips": {
-   "date": "2026-12-28",
-   "foreign_lots": -1451,
-   "trust_lots": 5107,
-   "dealer_lots": 284,
-   "foreign_streak": -1,
-   "trust_streak": 1,
-   "foreign_5d_pct_vol": 11.0,
-   "trust_5d_pct_vol": 9.65,
-   "inst_5d_pct_vol": 23.4,
-   "margin_bal": 2703,
-   "margin_5d_chg_pct": 2.85,
-   "short_margin_ratio_pct": 2.44
+   "date": "2026-12-29",
+   "foreign_lots": -1768,
+   "trust_lots": 6009,
+   "dealer_lots": 55,
+   "foreign_streak": -2,
+   "trust_streak": 2,
+   "foreign_5d_pct_vol": -0.94,
+   "trust_5d_pct_vol": 28.74,
+   "inst_5d_pct_vol": 29.97,
+   "margin_bal": 2801,
+   "margin_5d_chg_pct": 10.23,
+   "short_margin_ratio_pct": 2.46
   },
-  "rs_pct_in_group": 74.3,
+  "rs_pct_in_group": 73.9,
   "ret63_pct": 2.08,
   "files": {
    "daily": "bars/4938.TW_D.csv",
@@ -642,6 +646,10 @@
    "daily": "bars/ABBV_D.csv",
    "weekly": "bars/ABBV_W.csv",
    "h60": "bars/ABBV_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 293.5199890136719
   }
  },
  {
@@ -791,6 +799,10 @@
    "daily": "bars/REGN_D.csv",
    "weekly": "bars/REGN_W.csv",
    "h60": "bars/REGN_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 1040.4000244140625
   }
  },
  {
@@ -950,7 +962,7 @@
   },
   "partial_latest": {
    "date": "2026-12-29",
-   "price": 42.70500183105469
+   "price": 42.189998626708984
   },
   "futures_contract": {
    "active": "SIH27.CMX",
@@ -1114,6 +1126,10 @@
    "daily": "bars/V_D.csv",
    "weekly": "bars/V_W.csv",
    "h60": "bars/V_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 446.32000732421875
   }
  },
  {
@@ -1270,23 +1286,23 @@
    "Pocket Pivot",
    "放量突破",
    "觸及極端上軌(未計分)",
-   "相對強度百分位 85.5"
+   "相對強度百分位 85.0"
   ],
   "chips": {
-   "date": "2026-12-28",
-   "foreign_lots": 14,
-   "trust_lots": -173,
-   "dealer_lots": 19,
-   "foreign_streak": 11,
-   "trust_streak": -11,
-   "foreign_5d_pct_vol": 33.78,
-   "trust_5d_pct_vol": -18.87,
-   "inst_5d_pct_vol": 15.65,
-   "margin_bal": 3216,
-   "margin_5d_chg_pct": 41.36,
-   "short_margin_ratio_pct": 5.88
+   "date": "2026-12-29",
+   "foreign_lots": 377,
+   "trust_lots": 49,
+   "dealer_lots": 143,
+   "foreign_streak": 12,
+   "trust_streak": 1,
+   "foreign_5d_pct_vol": 30.32,
+   "trust_5d_pct_vol": -10.57,
+   "inst_5d_pct_vol": 20.44,
+   "margin_bal": 3300,
+   "margin_5d_chg_pct": 22.4,
+   "short_margin_ratio_pct": 5.42
   },
-  "rs_pct_in_group": 85.5,
+  "rs_pct_in_group": 85.0,
   "ret63_pct": 21.5,
   "files": {
    "daily": "bars/2379.TW_D.csv",
@@ -1442,20 +1458,20 @@
    "均線糾結"
   ],
   "chips": {
-   "date": "2026-12-28",
-   "foreign_lots": 7507,
-   "trust_lots": -8628,
-   "dealer_lots": 198,
-   "foreign_streak": 7,
-   "trust_streak": -8,
-   "foreign_5d_pct_vol": 34.74,
-   "trust_5d_pct_vol": -50.74,
-   "inst_5d_pct_vol": -13.31,
-   "margin_bal": 1679,
-   "margin_5d_chg_pct": 6.0,
-   "short_margin_ratio_pct": 1.55
+   "date": "2026-12-29",
+   "foreign_lots": 5473,
+   "trust_lots": -6519,
+   "dealer_lots": 55,
+   "foreign_streak": 8,
+   "trust_streak": -9,
+   "foreign_5d_pct_vol": 42.74,
+   "trust_5d_pct_vol": -60.11,
+   "inst_5d_pct_vol": -14.75,
+   "margin_bal": 1671,
+   "margin_5d_chg_pct": 5.49,
+   "short_margin_ratio_pct": 1.56
   },
-  "rs_pct_in_group": 71.5,
+  "rs_pct_in_group": 71.1,
   "ret63_pct": -3.79,
   "files": {
    "daily": "bars/4904.TW_D.csv",
@@ -1609,6 +1625,10 @@
    "daily": "bars/ADP_D.csv",
    "weekly": "bars/ADP_W.csv",
    "h60": "bars/ADP_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 319.3399963378906
   }
  },
  {
@@ -1757,6 +1777,10 @@
    "daily": "bars/DIS_D.csv",
    "weekly": "bars/DIS_W.csv",
    "h60": "bars/DIS_60m.csv"
+  },
+  "partial_latest": {
+   "date": "2026-12-29",
+   "price": 135.25515747070312
   }
  },
  {
@@ -1916,7 +1940,7 @@
   },
   "partial_latest": {
    "date": "2026-12-29",
-   "price": 3630.0
+   "price": 3588.5
   },
   "futures_contract": {
    "active": "GCG27.CMX",
@@ -2077,7 +2101,7 @@
   },
   "partial_latest": {
    "date": "2026-12-29",
-   "price": 33.060001373291016
+   "price": 32.99599838256836
   }
  },
  {
@@ -2237,7 +2261,7 @@
   },
   "partial_latest": {
    "date": "2026-12-29",
-   "price": 441.0
+   "price": 446.0
   },
   "futures_contract": {
    "active": "ZCH27.CBT",
@@ -2404,7 +2428,7 @@
   },
   "partial_latest": {
    "date": "2026-12-29",
-   "price": 540.0
+   "price": 550.75
   },
   "futures_contract": {
    "active": "ZWH27.CBT",
