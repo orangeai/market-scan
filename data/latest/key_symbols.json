@@ -13,7 +13,10 @@
   "date": "2026-12-29",
   "close": 7393.3999,
   "chg_pct": -0.34,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-30",
+   "price": 7395.97021484375
+  }
  },
  {
   "symbol": "^IXIC",
@@ -21,7 +24,10 @@
   "date": "2026-12-29",
   "close": 24936.3301,
   "chg_pct": -0.61,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-30",
+   "price": 24938.515625
+  }
  },
  {
   "symbol": "^SOX",
@@ -29,7 +35,10 @@
   "date": "2026-12-29",
   "close": 9634.7998,
   "chg_pct": -1.94,
-  "partial_latest": null
+  "partial_latest": {
+   "date": "2026-12-30",
+   "price": 9619.98046875
+  }
  },
  {
   "symbol": "NQ=F",
@@ -39,7 +48,7 @@
   "chg_pct": -0.58,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 28160.0
+   "price": 28113.75
   }
  },
  {
@@ -50,7 +59,7 @@
   "chg_pct": -1.08,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 3581.39990234375
+   "price": 3553.60009765625
   }
  },
  {
@@ -61,7 +70,7 @@
   "chg_pct": -1.2,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 77.91000366210938
+   "price": 77.18000030517578
   }
  },
  {
@@ -72,7 +81,7 @@
   "chg_pct": -0.87,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 85.94999694824219
+   "price": 85.41999816894531
   }
  },
  {
@@ -83,18 +92,18 @@
   "chg_pct": 0.23,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 33.0890007019043
+   "price": 33.06700134277344
   }
  },
  {
   "symbol": "BTC-USD",
   "name": "比特幣",
-  "date": "2026-12-28",
-  "close": 48965.0312,
-  "chg_pct": -0.55,
+  "date": "2026-12-29",
+  "close": 48033.0781,
+  "chg_pct": -1.9,
   "partial_latest": {
    "date": "2026-12-30",
-   "price": 48740.2109375
+   "price": 48592.6484375
   }
  }
 ]
