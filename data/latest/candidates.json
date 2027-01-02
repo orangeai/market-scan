@@ -1645,7 +1645,7 @@
   "group": "加密貨幣",
   "date": "2026-12-31",
   "close": 5.5072,
-  "bars": 730,
+  "bars": 729,
   "has_volume": true,
   "direction": "空",
   "trend_long": {
@@ -1795,8 +1795,8 @@
    "h60": "bars/AVAX-USD_60m.csv"
   },
   "partial_latest": {
-   "date": "2027-01-01",
-   "price": 5.63100004196167
+   "date": "2027-01-02",
+   "price": 5.322999954223633
   }
  },
  {
